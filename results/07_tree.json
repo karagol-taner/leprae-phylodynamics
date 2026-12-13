@@ -1,0 +1,31 @@
+{
+  "constant_sites_passed": {
+    "A": 600265,
+    "C": 836893,
+    "G": 847667,
+    "T": 604441
+  },
+  "lowcov_sensitivity_tree": {
+    "report": "tree/leprae_ml_with_lowcov.iqtree",
+    "treefile": "tree/leprae_ml_with_lowcov.treefile"
+  },
+  "outgroup": [
+    "IoW",
+    "Ir25",
+    "Ir36",
+    "M406616",
+    "R13_11",
+    "R23_12",
+    "R30_13"
+  ],
+  "report": "tree/leprae_ml.iqtree",
+  "root_to_tip_regression": {
+    "correlation_r": 0.099363,
+    "ingroup_tips": 116,
+    "p_value_10000_permutations": 0.036496,
+    "r_squared": 0.009873,
+    "slope_subst_per_site_per_year": 2.6475720835015713e-09,
+    "x_intercept_tmrca_ce": -5386.31
+  },
+  "treefile": "tree/leprae_ml.treefile"
+}

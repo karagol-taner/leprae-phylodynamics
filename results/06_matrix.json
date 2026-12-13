@@ -1,0 +1,1266 @@
+{
+  "beast_primary": {
+    "alignment": "matrix/beast_leprae.fasta",
+    "constant_site_weights": {
+      "A": 656056,
+      "C": 896449,
+      "G": 907497,
+      "T": 661153
+    },
+    "sites_tsv": "matrix/beast_leprae_sites.tsv",
+    "taxa": 116,
+    "variable_sites": 2008
+  },
+  "beast_with_lowcov": {
+    "alignment": "matrix/beast_leprae_with_lowcov.fasta",
+    "constant_site_weights": {
+      "A": 655800,
+      "C": 896029,
+      "G": 907096,
+      "T": 660906
+    },
+    "enabled": true,
+    "taxa": 117,
+    "variable_sites": 3332
+  },
+  "callable_positions": 3123316,
+  "dropped_lowcov_genomes": [
+    "ARLP_63",
+    "ARLP_65"
+  ],
+  "lowcov_sensitivity_genomes": [
+    "SGW_S3_1"
+  ],
+  "ml_primary": {
+    "alignment": "matrix/ml_outgroup.fasta",
+    "constant_site_weights": {
+      "A": 600265,
+      "C": 836893,
+      "G": 847667,
+      "T": 604441
+    },
+    "taxa": 123,
+    "variable_sites": 233897
+  },
+  "ml_with_lowcov": {
+    "alignment": "matrix/ml_with_lowcov.fasta",
+    "constant_site_weights": {
+      "A": 600081,
+      "C": 836505,
+      "G": 847311,
+      "T": 604277
+    },
+    "enabled": true,
+    "taxa": 124,
+    "variable_sites": 234989
+  },
+  "outgroup_genomes": [
+    "IoW",
+    "Ir25",
+    "Ir36",
+    "M406616",
+    "R13_11",
+    "R23_12",
+    "R30_13"
+  ],
+  "pairwise_cohort_snp_distances": {
+    "ancient_uk_human__vs__ancient_uk_human": {
+      "pairs": 66,
+      "raw_snp_max": 145,
+      "raw_snp_median": 46.5,
+      "raw_snp_min": 0,
+      "snps_per_callable_mb_median": 16.7852
+    },
+    "ancient_uk_human__vs__medieval_europe_human": {
+      "pairs": 36,
+      "raw_snp_max": 149,
+      "raw_snp_median": 59.0,
+      "raw_snp_min": 10,
+      "snps_per_callable_mb_median": 21.5104
+    },
+    "ancient_uk_human__vs__modern_global_human": {
+      "pairs": 1104,
+      "raw_snp_max": 441,
+      "raw_snp_median": 89.0,
+      "raw_snp_min": 14,
+      "snps_per_callable_mb_median": 31.478
+    },
+    "ancient_uk_human__vs__modern_uk_squirrel": {
+      "pairs": 108,
+      "raw_snp_max": 134,
+      "raw_snp_median": 58.5,
+      "raw_snp_min": 31,
+      "snps_per_callable_mb_median": 22.0404
+    },
+    "medieval_europe_human__vs__medieval_europe_human": {
+      "pairs": 3,
+      "raw_snp_max": 72,
+      "raw_snp_median": 65,
+      "raw_snp_min": 12,
+      "snps_per_callable_mb_median": 22.3112
+    },
+    "medieval_europe_human__vs__modern_global_human": {
+      "pairs": 276,
+      "raw_snp_max": 370,
+      "raw_snp_median": 80.0,
+      "raw_snp_min": 26,
+      "snps_per_callable_mb_median": 26.5809
+    },
+    "medieval_europe_human__vs__modern_uk_squirrel": {
+      "pairs": 27,
+      "raw_snp_max": 84,
+      "raw_snp_median": 71,
+      "raw_snp_min": 55,
+      "snps_per_callable_mb_median": 26.1009
+    },
+    "modern_global_human__vs__modern_global_human": {
+      "pairs": 4186,
+      "raw_snp_max": 408,
+      "raw_snp_median": 106.0,
+      "raw_snp_min": 0,
+      "snps_per_callable_mb_median": 34.2585
+    },
+    "modern_global_human__vs__modern_uk_squirrel": {
+      "pairs": 828,
+      "raw_snp_max": 383,
+      "raw_snp_median": 105.0,
+      "raw_snp_min": 28,
+      "snps_per_callable_mb_median": 35.2717
+    },
+    "modern_uk_squirrel__vs__modern_uk_squirrel": {
+      "pairs": 36,
+      "raw_snp_max": 11,
+      "raw_snp_median": 1.0,
+      "raw_snp_min": 0,
+      "snps_per_callable_mb_median": 0.3203
+    }
+  },
+  "per_genome_callable_breadth": {
+    "1262-16": {
+      "callable_2x_bp": 3123285,
+      "callable_2x_frac": 0.99999,
+      "callable_3x_bp": 3123283,
+      "callable_3x_frac": 0.999989,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "3077": {
+      "callable_2x_bp": 3063867,
+      "callable_2x_frac": 0.980966,
+      "callable_3x_bp": 2991524,
+      "callable_3x_frac": 0.957804,
+      "cohort": "medieval_europe_human",
+      "status": "primary"
+    },
+    "ARLP_07": {
+      "callable_2x_bp": 3123260,
+      "callable_2x_frac": 0.999982,
+      "callable_3x_bp": 3123255,
+      "callable_3x_frac": 0.99998,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_08": {
+      "callable_2x_bp": 3100386,
+      "callable_2x_frac": 0.992658,
+      "callable_3x_bp": 3044399,
+      "callable_3x_frac": 0.974733,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_10": {
+      "callable_2x_bp": 3123283,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123272,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_11": {
+      "callable_2x_bp": 3123258,
+      "callable_2x_frac": 0.999981,
+      "callable_3x_bp": 3123240,
+      "callable_3x_frac": 0.999976,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_12": {
+      "callable_2x_bp": 3123291,
+      "callable_2x_frac": 0.999992,
+      "callable_3x_bp": 3123279,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_13": {
+      "callable_2x_bp": 3123272,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123268,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_14": {
+      "callable_2x_bp": 3123200,
+      "callable_2x_frac": 0.999963,
+      "callable_3x_bp": 3123156,
+      "callable_3x_frac": 0.999949,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_20": {
+      "callable_2x_bp": 3123224,
+      "callable_2x_frac": 0.999971,
+      "callable_3x_bp": 3123220,
+      "callable_3x_frac": 0.999969,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_23": {
+      "callable_2x_bp": 3123254,
+      "callable_2x_frac": 0.99998,
+      "callable_3x_bp": 3123247,
+      "callable_3x_frac": 0.999978,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_25": {
+      "callable_2x_bp": 3123280,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123277,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_27": {
+      "callable_2x_bp": 3123297,
+      "callable_2x_frac": 0.999994,
+      "callable_3x_bp": 3123283,
+      "callable_3x_frac": 0.999989,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_29": {
+      "callable_2x_bp": 3123291,
+      "callable_2x_frac": 0.999992,
+      "callable_3x_bp": 3123289,
+      "callable_3x_frac": 0.999991,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_30": {
+      "callable_2x_bp": 3123270,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123268,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_32": {
+      "callable_2x_bp": 3123275,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123273,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_37": {
+      "callable_2x_bp": 3123281,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123279,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_40": {
+      "callable_2x_bp": 3123244,
+      "callable_2x_frac": 0.999977,
+      "callable_3x_bp": 3123230,
+      "callable_3x_frac": 0.999972,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_46": {
+      "callable_2x_bp": 3123215,
+      "callable_2x_frac": 0.999968,
+      "callable_3x_bp": 3123181,
+      "callable_3x_frac": 0.999957,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_48": {
+      "callable_2x_bp": 3110525,
+      "callable_2x_frac": 0.995905,
+      "callable_3x_bp": 3089710,
+      "callable_3x_frac": 0.98924,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_49": {
+      "callable_2x_bp": 3123273,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123272,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_52": {
+      "callable_2x_bp": 3123284,
+      "callable_2x_frac": 0.99999,
+      "callable_3x_bp": 3123273,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_57": {
+      "callable_2x_bp": 3123259,
+      "callable_2x_frac": 0.999982,
+      "callable_3x_bp": 3123258,
+      "callable_3x_frac": 0.999981,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_62": {
+      "callable_2x_bp": 3123270,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123266,
+      "callable_3x_frac": 0.999984,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_63": {
+      "callable_2x_bp": 783904,
+      "callable_2x_frac": 0.250985,
+      "callable_3x_bp": 231527,
+      "callable_3x_frac": 0.074129,
+      "cohort": "modern_global_human",
+      "status": "excluded_low_breadth"
+    },
+    "ARLP_65": {
+      "callable_2x_bp": 250163,
+      "callable_2x_frac": 0.080095,
+      "callable_3x_bp": 38877,
+      "callable_3x_frac": 0.012447,
+      "cohort": "modern_global_human",
+      "status": "excluded_low_breadth"
+    },
+    "ARLP_68": {
+      "callable_2x_bp": 3123272,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123272,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_73": {
+      "callable_2x_bp": 3119050,
+      "callable_2x_frac": 0.998634,
+      "callable_3x_bp": 3117016,
+      "callable_3x_frac": 0.997983,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "ARLP_74": {
+      "callable_2x_bp": 3123183,
+      "callable_2x_frac": 0.999957,
+      "callable_3x_bp": 3123168,
+      "callable_3x_frac": 0.999953,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "BP": {
+      "callable_2x_bp": 3121714,
+      "callable_2x_frac": 0.999487,
+      "callable_3x_bp": 3120596,
+      "callable_3x_frac": 0.999129,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn7-39": {
+      "callable_2x_bp": 3123271,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123270,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn7-41": {
+      "callable_2x_bp": 3123278,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123271,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn8-46": {
+      "callable_2x_bp": 3123270,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123269,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn8-47": {
+      "callable_2x_bp": 2788914,
+      "callable_2x_frac": 0.892934,
+      "callable_3x_bp": 2302354,
+      "callable_3x_frac": 0.737151,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn8-51": {
+      "callable_2x_bp": 3101160,
+      "callable_2x_frac": 0.992906,
+      "callable_3x_bp": 3075999,
+      "callable_3x_frac": 0.98485,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Bn8-52": {
+      "callable_2x_bp": 3123243,
+      "callable_2x_frac": 0.999977,
+      "callable_3x_bp": 3123238,
+      "callable_3x_frac": 0.999975,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br1": {
+      "callable_2x_bp": 3111194,
+      "callable_2x_frac": 0.996119,
+      "callable_3x_bp": 3103562,
+      "callable_3x_frac": 0.993675,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-14": {
+      "callable_2x_bp": 3123269,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123269,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-16": {
+      "callable_2x_bp": 3116023,
+      "callable_2x_frac": 0.997665,
+      "callable_3x_bp": 3112073,
+      "callable_3x_frac": 0.9964,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-17": {
+      "callable_2x_bp": 3123276,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123275,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-18": {
+      "callable_2x_bp": 3123282,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123268,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-19": {
+      "callable_2x_bp": 3123286,
+      "callable_2x_frac": 0.99999,
+      "callable_3x_bp": 3123285,
+      "callable_3x_frac": 0.99999,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-20": {
+      "callable_2x_bp": 3123273,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123270,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-21": {
+      "callable_2x_bp": 3123272,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123271,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-24": {
+      "callable_2x_bp": 3113475,
+      "callable_2x_frac": 0.996849,
+      "callable_3x_bp": 3098929,
+      "callable_3x_frac": 0.992192,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-26": {
+      "callable_2x_bp": 3123271,
+      "callable_2x_frac": 0.999986,
+      "callable_3x_bp": 3123264,
+      "callable_3x_frac": 0.999983,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-27": {
+      "callable_2x_bp": 3123285,
+      "callable_2x_frac": 0.99999,
+      "callable_3x_bp": 3123279,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-45": {
+      "callable_2x_bp": 3123270,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123266,
+      "callable_3x_frac": 0.999984,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-46": {
+      "callable_2x_bp": 3122968,
+      "callable_2x_frac": 0.999889,
+      "callable_3x_bp": 3122915,
+      "callable_3x_frac": 0.999872,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Br2016-47": {
+      "callable_2x_bp": 3123269,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123267,
+      "callable_3x_frac": 0.999984,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "BrMM1": {
+      "callable_2x_bp": 3119939,
+      "callable_2x_frac": 0.998919,
+      "callable_3x_bp": 3117747,
+      "callable_3x_frac": 0.998217,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "BrMM2": {
+      "callable_2x_bp": 3121334,
+      "callable_2x_frac": 0.999365,
+      "callable_3x_bp": 3119917,
+      "callable_3x_frac": 0.998912,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "BrMM4": {
+      "callable_2x_bp": 3123109,
+      "callable_2x_frac": 0.999934,
+      "callable_3x_bp": 3123089,
+      "callable_3x_frac": 0.999927,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "BrMM5": {
+      "callable_2x_bp": 3122350,
+      "callable_2x_frac": 0.999691,
+      "callable_3x_bp": 3121793,
+      "callable_3x_frac": 0.999512,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Brw15-1": {
+      "callable_2x_bp": 3123279,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123273,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-10": {
+      "callable_2x_bp": 3123274,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123270,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-12": {
+      "callable_2x_bp": 3122855,
+      "callable_2x_frac": 0.999852,
+      "callable_3x_bp": 3122770,
+      "callable_3x_frac": 0.999825,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-13": {
+      "callable_2x_bp": 2972223,
+      "callable_2x_frac": 0.951624,
+      "callable_3x_bp": 2699066,
+      "callable_3x_frac": 0.864167,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-17": {
+      "callable_2x_bp": 2950162,
+      "callable_2x_frac": 0.944561,
+      "callable_3x_bp": 2641793,
+      "callable_3x_frac": 0.84583,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-20": {
+      "callable_2x_bp": 3123259,
+      "callable_2x_frac": 0.999982,
+      "callable_3x_bp": 3123254,
+      "callable_3x_frac": 0.99998,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-25": {
+      "callable_2x_bp": 3123278,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123274,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-5": {
+      "callable_2x_bp": 3123160,
+      "callable_2x_frac": 0.99995,
+      "callable_3x_bp": 3123107,
+      "callable_3x_frac": 0.999933,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "Brw15-6": {
+      "callable_2x_bp": 3006555,
+      "callable_2x_frac": 0.962616,
+      "callable_3x_bp": 2773059,
+      "callable_3x_frac": 0.887857,
+      "cohort": "modern_uk_squirrel",
+      "status": "primary"
+    },
+    "CHRY023": {
+      "callable_2x_bp": 2997221,
+      "callable_2x_frac": 0.959628,
+      "callable_3x_bp": 2839809,
+      "callable_3x_frac": 0.909229,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "CHRY044": {
+      "callable_2x_bp": 3019864,
+      "callable_2x_frac": 0.966878,
+      "callable_3x_bp": 2940237,
+      "callable_3x_frac": 0.941383,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "EDI006": {
+      "callable_2x_bp": 3121841,
+      "callable_2x_frac": 0.999528,
+      "callable_3x_bp": 3121346,
+      "callable_3x_frac": 0.999369,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "EGG": {
+      "callable_2x_bp": 3123289,
+      "callable_2x_frac": 0.999991,
+      "callable_3x_bp": 3123277,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Fio3": {
+      "callable_2x_bp": 3100436,
+      "callable_2x_frac": 0.992674,
+      "callable_3x_bp": 3058963,
+      "callable_3x_frac": 0.979396,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "GC96": {
+      "callable_2x_bp": 3099268,
+      "callable_2x_frac": 0.9923,
+      "callable_3x_bp": 3075369,
+      "callable_3x_frac": 0.984649,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "Gu4-17": {
+      "callable_2x_bp": 3119967,
+      "callable_2x_frac": 0.998928,
+      "callable_3x_bp": 3117872,
+      "callable_3x_frac": 0.998257,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Gu4-19L": {
+      "callable_2x_bp": 3122934,
+      "callable_2x_frac": 0.999878,
+      "callable_3x_bp": 3122883,
+      "callable_3x_frac": 0.999861,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Gu5-23": {
+      "callable_2x_bp": 3123270,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123269,
+      "callable_3x_frac": 0.999985,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "IoW": {
+      "callable_2x_bp": 2306981,
+      "callable_2x_frac": 0.738632,
+      "callable_3x_bp": 2085263,
+      "callable_3x_frac": 0.667644,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "Ir25": {
+      "callable_2x_bp": 1909493,
+      "callable_2x_frac": 0.611367,
+      "callable_3x_bp": 1851868,
+      "callable_3x_frac": 0.592917,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "Ir36": {
+      "callable_2x_bp": 1983100,
+      "callable_2x_frac": 0.634934,
+      "callable_3x_bp": 1956334,
+      "callable_3x_frac": 0.626364,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "JDS097": {
+      "callable_2x_bp": 3067081,
+      "callable_2x_frac": 0.981995,
+      "callable_3x_bp": 3008582,
+      "callable_3x_frac": 0.963265,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "Jorgen_625": {
+      "callable_2x_bp": 3123234,
+      "callable_2x_frac": 0.999974,
+      "callable_3x_bp": 3123211,
+      "callable_3x_frac": 0.999966,
+      "cohort": "medieval_europe_human",
+      "status": "primary"
+    },
+    "KirkHill": {
+      "callable_2x_bp": 2780183,
+      "callable_2x_frac": 0.890138,
+      "callable_3x_bp": 2498992,
+      "callable_3x_frac": 0.800109,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "M406616": {
+      "callable_2x_bp": 2514266,
+      "callable_2x_frac": 0.804999,
+      "callable_3x_bp": 2492441,
+      "callable_3x_frac": 0.798011,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "ML2-5": {
+      "callable_2x_bp": 3122397,
+      "callable_2x_frac": 0.999706,
+      "callable_3x_bp": 3122391,
+      "callable_3x_frac": 0.999704,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "MMW_H50": {
+      "callable_2x_bp": 2813526,
+      "callable_2x_frac": 0.900814,
+      "callable_3x_bp": 2599448,
+      "callable_3x_frac": 0.832272,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "MMW_H80": {
+      "callable_2x_bp": 3122210,
+      "callable_2x_frac": 0.999646,
+      "callable_3x_bp": 3121868,
+      "callable_3x_frac": 0.999536,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "MMW_H94": {
+      "callable_2x_bp": 3090544,
+      "callable_2x_frac": 0.989507,
+      "callable_3x_bp": 3061590,
+      "callable_3x_frac": 0.980237,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "Ml10-91": {
+      "callable_2x_bp": 3123295,
+      "callable_2x_frac": 0.999993,
+      "callable_3x_bp": 3123295,
+      "callable_3x_frac": 0.999993,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-93": {
+      "callable_2x_bp": 3122654,
+      "callable_2x_frac": 0.999788,
+      "callable_3x_bp": 3122604,
+      "callable_3x_frac": 0.999772,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-94": {
+      "callable_2x_bp": 3123252,
+      "callable_2x_frac": 0.99998,
+      "callable_3x_bp": 3123250,
+      "callable_3x_frac": 0.999979,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-95": {
+      "callable_2x_bp": 3123280,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123276,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-96": {
+      "callable_2x_bp": 3123287,
+      "callable_2x_frac": 0.999991,
+      "callable_3x_bp": 3123271,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-97": {
+      "callable_2x_bp": 3123278,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123277,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-98": {
+      "callable_2x_bp": 3123291,
+      "callable_2x_frac": 0.999992,
+      "callable_3x_bp": 3123286,
+      "callable_3x_frac": 0.99999,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml10-99": {
+      "callable_2x_bp": 3123281,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123279,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml2-10": {
+      "callable_2x_bp": 3092428,
+      "callable_2x_frac": 0.990111,
+      "callable_3x_bp": 3092420,
+      "callable_3x_frac": 0.990108,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml6-50": {
+      "callable_2x_bp": 3123293,
+      "callable_2x_frac": 0.999993,
+      "callable_3x_bp": 3123280,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml6-55": {
+      "callable_2x_bp": 3123259,
+      "callable_2x_frac": 0.999982,
+      "callable_3x_bp": 3123251,
+      "callable_3x_frac": 0.999979,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-79": {
+      "callable_2x_bp": 3123281,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123277,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-80": {
+      "callable_2x_bp": 3123269,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123255,
+      "callable_3x_frac": 0.99998,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-81": {
+      "callable_2x_bp": 3123305,
+      "callable_2x_frac": 0.999996,
+      "callable_3x_bp": 3123305,
+      "callable_3x_frac": 0.999996,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-82": {
+      "callable_2x_bp": 3123274,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123272,
+      "callable_3x_frac": 0.999986,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-83": {
+      "callable_2x_bp": 3123224,
+      "callable_2x_frac": 0.999971,
+      "callable_3x_bp": 3123222,
+      "callable_3x_frac": 0.99997,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-84": {
+      "callable_2x_bp": 3123282,
+      "callable_2x_frac": 0.999989,
+      "callable_3x_bp": 3123266,
+      "callable_3x_frac": 0.999984,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-86": {
+      "callable_2x_bp": 3123278,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123276,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ml9-87": {
+      "callable_2x_bp": 3123275,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123264,
+      "callable_3x_frac": 0.999983,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng12-33": {
+      "callable_2x_bp": 3123241,
+      "callable_2x_frac": 0.999976,
+      "callable_3x_bp": 3123239,
+      "callable_3x_frac": 0.999975,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng13-32": {
+      "callable_2x_bp": 3123274,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123259,
+      "callable_3x_frac": 0.999982,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng13-33": {
+      "callable_2x_bp": 3123278,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123275,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng14-35": {
+      "callable_2x_bp": 3114184,
+      "callable_2x_frac": 0.997076,
+      "callable_3x_bp": 3113256,
+      "callable_3x_frac": 0.996779,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng15-36": {
+      "callable_2x_bp": 3123268,
+      "callable_2x_frac": 0.999985,
+      "callable_3x_bp": 3123254,
+      "callable_3x_frac": 0.99998,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng15-37": {
+      "callable_2x_bp": 3123277,
+      "callable_2x_frac": 0.999988,
+      "callable_3x_bp": 3123277,
+      "callable_3x_frac": 0.999988,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng16-38": {
+      "callable_2x_bp": 3123276,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123276,
+      "callable_3x_frac": 0.999987,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ng17-39": {
+      "callable_2x_bp": 3123287,
+      "callable_2x_frac": 0.999991,
+      "callable_3x_bp": 3123284,
+      "callable_3x_frac": 0.99999,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Pak": {
+      "callable_2x_bp": 3120484,
+      "callable_2x_frac": 0.999093,
+      "callable_3x_bp": 3119174,
+      "callable_3x_frac": 0.998674,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "R13_11": {
+      "callable_2x_bp": 2513356,
+      "callable_2x_frac": 0.804708,
+      "callable_3x_bp": 2496392,
+      "callable_3x_frac": 0.799276,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "R23_12": {
+      "callable_2x_bp": 2073456,
+      "callable_2x_frac": 0.663864,
+      "callable_3x_bp": 2038045,
+      "callable_3x_frac": 0.652526,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "R30_13": {
+      "callable_2x_bp": 2514133,
+      "callable_2x_frac": 0.804956,
+      "callable_3x_bp": 2497676,
+      "callable_3x_frac": 0.799687,
+      "cohort": "outgroup_lepromatosis",
+      "status": "outgroup"
+    },
+    "Refshale_16": {
+      "callable_2x_bp": 3123226,
+      "callable_2x_frac": 0.999971,
+      "callable_3x_bp": 3123208,
+      "callable_3x_frac": 0.999965,
+      "cohort": "medieval_europe_human",
+      "status": "primary"
+    },
+    "SGW_S3_1": {
+      "callable_2x_bp": 753396,
+      "callable_2x_frac": 0.241217,
+      "callable_3x_bp": 331792,
+      "callable_3x_frac": 0.106231,
+      "cohort": "ancient_uk_squirrel",
+      "status": "lowcov_sensitivity"
+    },
+    "SK14": {
+      "callable_2x_bp": 3122905,
+      "callable_2x_frac": 0.999868,
+      "callable_3x_bp": 3122737,
+      "callable_3x_frac": 0.999815,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "SK2": {
+      "callable_2x_bp": 3101112,
+      "callable_2x_frac": 0.992891,
+      "callable_3x_bp": 3082061,
+      "callable_3x_frac": 0.986791,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "SK8": {
+      "callable_2x_bp": 3121836,
+      "callable_2x_frac": 0.999526,
+      "callable_3x_bp": 3121122,
+      "callable_3x_frac": 0.999298,
+      "cohort": "ancient_uk_human",
+      "status": "primary"
+    },
+    "US57": {
+      "callable_2x_bp": 3122398,
+      "callable_2x_frac": 0.999706,
+      "callable_3x_bp": 3120938,
+      "callable_3x_frac": 0.999239,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye2-3": {
+      "callable_2x_bp": 3085563,
+      "callable_2x_frac": 0.987913,
+      "callable_3x_bp": 3048708,
+      "callable_3x_frac": 0.976113,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye3s2": {
+      "callable_2x_bp": 3079998,
+      "callable_2x_frac": 0.986131,
+      "callable_3x_bp": 3005250,
+      "callable_3x_frac": 0.962199,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye4-10": {
+      "callable_2x_bp": 3123293,
+      "callable_2x_frac": 0.999993,
+      "callable_3x_bp": 3123284,
+      "callable_3x_frac": 0.99999,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye4-11": {
+      "callable_2x_bp": 3123294,
+      "callable_2x_frac": 0.999993,
+      "callable_3x_bp": 3123286,
+      "callable_3x_frac": 0.99999,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye4-12": {
+      "callable_2x_bp": 3123274,
+      "callable_2x_frac": 0.999987,
+      "callable_3x_bp": 3123252,
+      "callable_3x_frac": 0.99998,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    },
+    "Ye4-8": {
+      "callable_2x_bp": 3123295,
+      "callable_2x_frac": 0.999993,
+      "callable_3x_bp": 3123292,
+      "callable_3x_frac": 0.999992,
+      "cohort": "modern_global_human",
+      "status": "primary"
+    }
+  },
+  "primary_leprae_genomes": [
+    "1262-16",
+    "3077",
+    "ARLP_07",
+    "ARLP_08",
+    "ARLP_10",
+    "ARLP_11",
+    "ARLP_12",
+    "ARLP_13",
+    "ARLP_14",
+    "ARLP_20",
+    "ARLP_23",
+    "ARLP_25",
+    "ARLP_27",
+    "ARLP_29",
+    "ARLP_30",
+    "ARLP_32",
+    "ARLP_37",
+    "ARLP_40",
+    "ARLP_46",
+    "ARLP_48",
+    "ARLP_49",
+    "ARLP_52",
+    "ARLP_57",
+    "ARLP_62",
+    "ARLP_68",
+    "ARLP_73",
+    "ARLP_74",
+    "BP",
+    "Bn7-39",
+    "Bn7-41",
+    "Bn8-46",
+    "Bn8-47",
+    "Bn8-51",
+    "Bn8-52",
+    "Br1",
+    "Br2016-14",
+    "Br2016-16",
+    "Br2016-17",
+    "Br2016-18",
+    "Br2016-19",
+    "Br2016-20",
+    "Br2016-21",
+    "Br2016-24",
+    "Br2016-26",
+    "Br2016-27",
+    "Br2016-45",
+    "Br2016-46",
+    "Br2016-47",
+    "BrMM1",
+    "BrMM2",
+    "BrMM4",
+    "BrMM5",
+    "Brw15-1",
+    "Brw15-10",
+    "Brw15-12",
+    "Brw15-13",
+    "Brw15-17",
+    "Brw15-20",
+    "Brw15-25",
+    "Brw15-5",
+    "Brw15-6",
+    "CHRY023",
+    "CHRY044",
+    "EDI006",
+    "EGG",
+    "Fio3",
+    "GC96",
+    "Gu4-17",
+    "Gu4-19L",
+    "Gu5-23",
+    "JDS097",
+    "Jorgen_625",
+    "KirkHill",
+    "ML2-5",
+    "MMW_H50",
+    "MMW_H80",
+    "MMW_H94",
+    "Ml10-91",
+    "Ml10-93",
+    "Ml10-94",
+    "Ml10-95",
+    "Ml10-96",
+    "Ml10-97",
+    "Ml10-98",
+    "Ml10-99",
+    "Ml2-10",
+    "Ml6-50",
+    "Ml6-55",
+    "Ml9-79",
+    "Ml9-80",
+    "Ml9-81",
+    "Ml9-82",
+    "Ml9-83",
+    "Ml9-84",
+    "Ml9-86",
+    "Ml9-87",
+    "Ng12-33",
+    "Ng13-32",
+    "Ng13-33",
+    "Ng14-35",
+    "Ng15-36",
+    "Ng15-37",
+    "Ng16-38",
+    "Ng17-39",
+    "Pak",
+    "Refshale_16",
+    "SK14",
+    "SK2",
+    "SK8",
+    "US57",
+    "Ye2-3",
+    "Ye3s2",
+    "Ye4-10",
+    "Ye4-11",
+    "Ye4-12",
+    "Ye4-8"
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "aicm_comparison": {
+    "delta_aicm_strict_minus_ucld": 946.289,
+    "preferred_clock": "ucld",
+    "strict_aicm": 8639862.314,
+    "ucld_aicm": 8638916.025
+  },
+  "drt_replicates_completed": 20,
+  "drt_replicates_expected": 20,
+  "max_tip_date_ce": 2016.0,
+  "models": {
+    "strict": {
+      "aicm": 8639862.314,
+      "clade_mrca_age_years": {
+        "set_modern_uk_squirrel": {
+          "ess": 4901.61,
+          "hpd95": [
+            57.83,
+            199.21
+          ],
+          "median": 117.16,
+          "posterior_prob_monophyletic": 0.9947
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 793.14,
+          "hpd95": [
+            2395.87,
+            3010.05
+          ],
+          "median": 2691.57,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clade_mrca_date_ce": {
+        "set_modern_uk_squirrel": {
+          "ess": 4901.61,
+          "hpd95": [
+            1816.79,
+            1958.17
+          ],
+          "median": 1898.84,
+          "posterior_prob_monophyletic": 0.9947
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 793.14,
+          "hpd95": [
+            -994.05,
+            -379.87
+          ],
+          "median": -675.57,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clock_rate_hpd95": [
+        1.3255518761043564e-08,
+        1.7312764637316687e-08
+      ],
+      "clock_rate_median": 1.5326848034121538e-08,
+      "converged_ess_ge_200": true,
+      "ess": {
+        "Tree.t:alignment.height": 793.14,
+        "clockRate.c": 518.69,
+        "posterior": 845.52,
+        "prior": 527.36,
+        "treeLikelihood": 6281.57
+      },
+      "log": "beast/leprae_strict.log",
+      "min_ess": 518.69,
+      "post_burnin_samples": 9108,
+      "root_tmrca_ce_hpd95": [
+        -994.05,
+        -379.87
+      ],
+      "root_tmrca_ce_median": -675.57,
+      "tree_height_years_hpd95": [
+        2395.87,
+        3010.05
+      ],
+      "tree_height_years_median": 2691.57
+    },
+    "ucld": {
+      "aicm": 8638916.025,
+      "clade_mrca_age_years": {
+        "set_modern_uk_squirrel": {
+          "ess": 1939.46,
+          "hpd95": [
+            44.11,
+            420.78
+          ],
+          "median": 171.21,
+          "posterior_prob_monophyletic": 0.9975
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 1247.89,
+          "hpd95": [
+            2275.88,
+            5911.06
+          ],
+          "median": 3673.88,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clade_mrca_date_ce": {
+        "set_modern_uk_squirrel": {
+          "ess": 1939.46,
+          "hpd95": [
+            1595.22,
+            1971.89
+          ],
+          "median": 1844.79,
+          "posterior_prob_monophyletic": 0.9975
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 1247.89,
+          "hpd95": [
+            -3895.06,
+            -259.88
+          ],
+          "median": -1657.88,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clock_rate_hpd95": [
+        4.43327312915609e-09,
+        1.6159173620223463e-08
+      ],
+      "clock_rate_median": 8.847552774268132e-09,
+      "converged_ess_ge_200": true,
+      "ess": {
+        "Tree.t:alignment.height": 260.03,
+        "clockRate.c": 329.39,
+        "posterior": 565.96,
+        "prior": 500.13,
+        "treeLikelihood": 6492.69,
+        "ucldStdev.c": 1587.05
+      },
+      "independent_chains_combined": 2,
+      "log": "beast/leprae_ucld.log",
+      "min_ess": 260.03,
+      "per_chain_clock_rate_medians": [
+        8.033509642404839e-09,
+        1.083905095368874e-08
+      ],
+      "post_burnin_samples": 16002,
+      "rate_cov_hpd95": [
+        0.90311,
+        2.4535
+      ],
+      "rate_cov_median": 1.46424,
+      "root_tmrca_ce_hpd95": [
+        -6237.11,
+        -240.55
+      ],
+      "root_tmrca_ce_median": -2248.73,
+      "tree_height_years_hpd95": [
+        2256.55,
+        8253.11
+      ],
+      "tree_height_years_median": 4264.73,
+      "ucld_stdev_hpd95": [
+        0.58782,
+        0.89023
+      ],
+      "ucld_stdev_median": 0.72997
+    },
+    "ucld_skyline": {
+      "aicm": 8638918.154,
+      "clade_mrca_age_years": {
+        "set_modern_uk_squirrel": {
+          "ess": 153.9,
+          "hpd95": [
+            56.29,
+            439.17
+          ],
+          "median": 224.42,
+          "posterior_prob_monophyletic": 0.9989
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 100.07,
+          "hpd95": [
+            1870.47,
+            4007.49
+          ],
+          "median": 2642.11,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clade_mrca_date_ce": {
+        "set_modern_uk_squirrel": {
+          "ess": 153.9,
+          "hpd95": [
+            1576.83,
+            1959.71
+          ],
+          "median": 1791.58,
+          "posterior_prob_monophyletic": 0.9989
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 100.07,
+          "hpd95": [
+            -1991.49,
+            145.53
+          ],
+          "median": -626.11,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clock_rate_hpd95": [
+        6.441769697003508e-09,
+        1.580474435821351e-08
+      ],
+      "clock_rate_median": 1.0576236398380307e-08,
+      "converged_ess_ge_200": false,
+      "ess": {
+        "Tree.t:alignment.height": 126.84,
+        "clockRate.c": 31.41,
+        "posterior": 41.05,
+        "prior": 36.69,
+        "treeLikelihood": 2315.4,
+        "ucldStdev.c": 482.46
+      },
+      "log": "beast/leprae_ucld_skyline.log",
+      "min_ess": 31.41,
+      "post_burnin_samples": 9001,
+      "rate_cov_hpd95": [
+        0.99632,
+        2.27775
+      ],
+      "rate_cov_median": 1.56286,
+      "root_tmrca_ce_hpd95": [
+        -2126.46,
+        154.18
+      ],
+      "root_tmrca_ce_median": -640.74,
+      "tree_height_years_hpd95": [
+        1861.82,
+        4142.46
+      ],
+      "tree_height_years_median": 2656.74,
+      "ucld_stdev_hpd95": [
+        0.56825,
+        0.83781
+      ],
+      "ucld_stdev_median": 0.69537
+    },
+    "with_lowcov_ucld": {
+      "aicm": 8664467.235,
+      "clade_mrca_age_years": {
+        "set_modern_uk_squirrel": {
+          "ess": 2314.76,
+          "hpd95": [
+            32.99,
+            248.15
+          ],
+          "median": 108.92,
+          "posterior_prob_monophyletic": 0.9981
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 451.68,
+          "hpd95": [
+            5134.37,
+            32678.67
+          ],
+          "median": 15851.11,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clade_mrca_date_ce": {
+        "set_modern_uk_squirrel": {
+          "ess": 2314.76,
+          "hpd95": [
+            1767.85,
+            1983.01
+          ],
+          "median": 1907.08,
+          "posterior_prob_monophyletic": 0.9981
+        },
+        "set_uk_squirrel_and_uk_medieval": {
+          "ess": 451.68,
+          "hpd95": [
+            -30662.67,
+            -3118.37
+          ],
+          "median": -13835.11,
+          "posterior_prob_monophyletic": 0.0
+        }
+      },
+      "clock_rate_hpd95": [
+        9.511180269505367e-09,
+        2.049677169418479e-08
+      ],
+      "clock_rate_median": 1.4342959029459338e-08,
+      "converged_ess_ge_200": true,
+      "ess": {
+        "Tree.t:alignment.height": 451.68,
+        "clockRate.c": 367.65,
+        "posterior": 597.65,
+        "prior": 585.98,
+        "treeLikelihood": 3390.89,
+        "ucldStdev.c": 923.25
+      },
+      "log": "beast/leprae_with_lowcov_ucld.log",
+      "min_ess": 367.65,
+      "post_burnin_samples": 9001,
+      "rate_cov_hpd95": [
+        0.90066,
+        2.54561
+      ],
+      "rate_cov_median": 1.44225,
+      "root_tmrca_ce_hpd95": [
+        -30662.67,
+        -3118.37
+      ],
+      "root_tmrca_ce_median": -13835.11,
+      "tree_height_years_hpd95": [
+        5134.37,
+        32678.67
+      ],
+      "tree_height_years_median": 15851.11,
+      "ucld_stdev_hpd95": [
+        0.60453,
+        0.91172
+      ],
+      "ucld_stdev_median": 0.74709
+    }
+  },
+  "randomised_hpd95": {
+    "drt_00": [
+      1.0000755311453708e-10,
+      4.2937870914603353e-10
+    ],
+    "drt_01": [
+      1.0004874590619497e-10,
+      3.5439092436727737e-09
+    ],
+    "drt_02": [
+      1.000004518430335e-10,
+      6.46562920747591e-10
+    ],
+    "drt_03": [
+      1.0001875310052402e-10,
+      2.5673449186521406e-09
+    ],
+    "drt_04": [
+      1.000085085673567e-10,
+      2.972608903997084e-09
+    ],
+    "drt_05": [
+      1.0002384928667004e-10,
+      7.859604556657802e-09
+    ],
+    "drt_06": [
+      1.0002120472044525e-10,
+      8.288590152354101e-09
+    ],
+    "drt_07": [
+      1.2583201006097392e-10,
+      3.862832641711339e-09
+    ],
+    "drt_08": [
+      1.000156292570077e-10,
+      1.1444024489836294e-09
+    ],
+    "drt_09": [
+      4.311802535527037e-10,
+      8.139017466431204e-09
+    ],
+    "drt_10": [
+      1.0014122018157179e-10,
+      2.935002100641445e-09
+    ],
+    "drt_11": [
+      1.0023906682993331e-10,
+      4.385659545263332e-09
+    ],
+    "drt_12": [
+      1.0006639675330252e-10,
+      1.495368866388714e-08
+    ],
+    "drt_13": [
+      1.0002931598822353e-10,
+      1.890916074210283e-09
+    ],
+    "drt_14": [
+      6.256431136212299e-10,
+      9.260677643820757e-09
+    ],
+    "drt_15": [
+      1.0002947964026415e-10,
+      4.470874704954442e-09
+    ],
+    "drt_16": [
+      1.023862439905665e-10,
+      9.826989174679825e-09
+    ],
+    "drt_17": [
+      1.000066648212728e-10,
+      1.810664944252257e-09
+    ],
+    "drt_18": [
+      3.6094599715338457e-09,
+      1.0020564849410838e-08
+    ],
+    "drt_19": [
+      1.0073055815206366e-10,
+      7.93843457617531e-09
+    ]
+  },
+  "real_clock_rate_hpd95": [
+    4.43327312915609e-09,
+    1.6159173620223463e-08
+  ],
+  "real_clock_rate_median": 8.847552774268132e-09,
+  "replicates_containing_real_median": [
+    "drt_12",
+    "drt_14",
+    "drt_16",
+    "drt_18"
+  ],
+  "replicates_overlapping_real": [
+    "drt_05",
+    "drt_06",
+    "drt_09",
+    "drt_12",
+    "drt_14",
+    "drt_15",
+    "drt_16",
+    "drt_18",
+    "drt_19"
+  ],
+  "temporal_signal_cr1_passed": false,
+  "temporal_signal_cr2_passed": false
+}

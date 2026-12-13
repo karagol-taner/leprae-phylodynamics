@@ -1,0 +1,94 @@
+{
+  "constant_site_weights": {
+    "A": 656056,
+    "C": 896449,
+    "G": 907497,
+    "T": 661153
+  },
+  "outgroup_excluded": [
+    "IoW",
+    "Ir25",
+    "Ir36",
+    "M406616",
+    "R13_11",
+    "R23_12",
+    "R30_13"
+  ],
+  "taxa_primary": 116,
+  "tip_date_ranges_sampled": {
+    "3077": [
+      1032,
+      1155
+    ],
+    "Brw15-17": [
+      2010,
+      2015
+    ],
+    "Brw15-6": [
+      2010,
+      2015
+    ],
+    "CHRY023": [
+      1034,
+      1162
+    ],
+    "CHRY044": [
+      1034,
+      1175
+    ],
+    "EDI006": [
+      575,
+      650
+    ],
+    "GC96": [
+      415,
+      545
+    ],
+    "JDS097": [
+      1231,
+      1384
+    ],
+    "Jorgen_625": [
+      1293,
+      1386
+    ],
+    "KirkHill": [
+      1030,
+      1155
+    ],
+    "MMW_H50": [
+      960,
+      1150
+    ],
+    "MMW_H80": [
+      960,
+      1150
+    ],
+    "MMW_H94": [
+      960,
+      1150
+    ],
+    "Refshale_16": [
+      1046,
+      1163
+    ],
+    "SK14": [
+      955,
+      1033
+    ],
+    "SK2": [
+      1268,
+      1283
+    ],
+    "SK8": [
+      1010,
+      1160
+    ]
+  },
+  "xml": {
+    "strict": "beast/leprae_strict.xml",
+    "ucld": "beast/leprae_ucld.xml",
+    "ucld_skyline": "beast/leprae_ucld_skyline.xml",
+    "ucld_with_lowcov": "beast/leprae_with_lowcov_ucld.xml"
+  }
+}

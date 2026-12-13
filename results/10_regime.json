@@ -1,0 +1,164 @@
+{
+  "posterior_clade_rates": {
+    "clade_rates_subst_per_site_per_year": {
+      "ancient_uk_human": {
+        "hpd95": [
+          5.034078408919546e-09,
+          1.3533334102233871e-08
+        ],
+        "median": 8.793827579934182e-09
+      },
+      "medieval_europe_human": {
+        "hpd95": [
+          2.0859207229541292e-09,
+          9.889718974796092e-09
+        ],
+        "median": 4.55383763268118e-09
+      },
+      "modern_global_human": {
+        "hpd95": [
+          4.917480298073548e-09,
+          1.6340923127013413e-08
+        ],
+        "median": 8.955853663319257e-09
+      },
+      "modern_uk_squirrel": {
+        "hpd95": [
+          3.5445794840652853e-09,
+          8.681395325618388e-09
+        ],
+        "median": 5.885569914272799e-09
+      }
+    },
+    "posterior_trees_evaluated": 16002,
+    "rate_ratio_squirrel_vs_ancient_uk_human": {
+      "hpd95": [
+        0.4227,
+        1.0142
+      ],
+      "median": 0.6655,
+      "posterior_prob_squirrel_faster": 0.0431
+    },
+    "rate_ratio_squirrel_vs_modern_human": {
+      "hpd95": [
+        0.3657,
+        0.9521
+      ],
+      "median": 0.6365,
+      "posterior_prob_squirrel_faster": 0.0256
+    }
+  },
+  "posterior_clade_rates_with_lowcov": {
+    "clade_rates_subst_per_site_per_year": {
+      "ancient_uk_human": {
+        "hpd95": [
+          4.186826147387031e-09,
+          1.208976085298132e-08
+        ],
+        "median": 7.74031158837107e-09
+      },
+      "ancient_uk_squirrel": {
+        "hpd95": [
+          1.4886632227854556e-09,
+          4.557615791066405e-08
+        ],
+        "median": 1.514193289478558e-08
+      },
+      "medieval_europe_human": {
+        "hpd95": [
+          4.477442807431838e-09,
+          1.27934715294998e-08
+        ],
+        "median": 8.141427475131163e-09
+      },
+      "modern_global_human": {
+        "hpd95": [
+          1.077597630559536e-08,
+          1.931965660221953e-08
+        ],
+        "median": 1.4711019852827549e-08
+      },
+      "modern_uk_squirrel": {
+        "hpd95": [
+          4.8226977937115215e-09,
+          1.0223670345663303e-08
+        ],
+        "median": 7.225236780164731e-09
+      }
+    },
+    "posterior_trees_evaluated": 9001,
+    "rate_ratio_squirrel_vs_ancient_uk_human": {
+      "hpd95": [
+        0.5725,
+        1.4115
+      ],
+      "median": 0.9301,
+      "posterior_prob_squirrel_faster": 0.3664
+    },
+    "rate_ratio_squirrel_vs_modern_human": {
+      "hpd95": [
+        0.3439,
+        0.6693
+      ],
+      "median": 0.4904,
+      "posterior_prob_squirrel_faster": 0.0002
+    }
+  },
+  "selection_and_mutational_spectrum": {
+    "fisher_p_ct_spectrum_squirrel_vs_modern_human": 0.447561,
+    "fisher_p_nonsyn_syn_squirrel_vs_modern_human": 0.431572,
+    "hyphy_relax": {
+      "lrt_statistic": 2.869344871025532,
+      "p_value": 0.0902816133071287,
+      "relaxation_parameter_K": 1.206260856008543
+    },
+    "per_clade": {
+      "ancient_human": {
+        "C_to_T_or_G_to_A": 94,
+        "N": 53,
+        "S": 169,
+        "c_to_t_transition_fraction": 0.3082,
+        "cds_subst_per_mb": 132.1178,
+        "cds_to_pseudogene_density_ratio": 2.1711,
+        "dN_over_dS": 0.1072,
+        "intergenic": 51,
+        "pseudo": 31,
+        "pseudogene_subst_per_mb": 60.8538,
+        "stop": 1,
+        "total_subst": 305
+      },
+      "modern_global_human": {
+        "C_to_T_or_G_to_A": 781,
+        "N": 508,
+        "S": 283,
+        "c_to_t_transition_fraction": 0.494,
+        "cds_subst_per_mb": 473.3726,
+        "cds_to_pseudogene_density_ratio": 0.9531,
+        "dN_over_dS": 0.6134,
+        "intergenic": 529,
+        "pseudo": 253,
+        "pseudogene_subst_per_mb": 496.6452,
+        "stop": 8,
+        "total_subst": 1581
+      },
+      "squirrel_clade": {
+        "C_to_T_or_G_to_A": 19,
+        "N": 16,
+        "S": 12,
+        "c_to_t_transition_fraction": 0.4318,
+        "cds_subst_per_mb": 16.5888,
+        "cds_to_pseudogene_density_ratio": 1.2072,
+        "dN_over_dS": 0.4557,
+        "intergenic": 9,
+        "pseudo": 7,
+        "pseudogene_subst_per_mb": 13.7412,
+        "stop": 0,
+        "total_subst": 44
+      }
+    },
+    "potential_nonsyn_sites": 1127095.33,
+    "potential_syn_sites": 385171.67,
+    "unmasked_intact_cds_bp": 1687888,
+    "unmasked_pseudogene_bp": 509418
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "bed": "mask/excluded.bed",
+  "callable_fraction": 0.955668,
+  "callable_positions": 3123316,
+  "excluded_fraction": 0.044332,
+  "excluded_intervals": 437,
+  "excluded_positions": 144887,
+  "genbank_repeat_pe_ppe_bp": 22132,
+  "genbank_rrna_trna_bp": 9082,
+  "kmer": 35,
+  "low_complexity_bp": 348,
+  "max_mismatch": 2,
+  "nonunique_35mer_bp": 117413
+}
