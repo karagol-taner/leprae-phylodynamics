@@ -184,10 +184,8 @@ def despine(ax, top=True, right=True, left=False, bottom=False):
         ax.spines["bottom"].set_visible(False)
 
 
-def panel_tag(fig, ax, letter, dx=-0.035, dy=0.012):
-    bb = ax.get_position()
-    fig.text(max(0.006, bb.x0 + dx), min(0.992, bb.y1 + dy), letter,
-             fontsize=13, fontweight="bold", va="top", ha="left")
+def panel_tag_xy(fig, x, y, letter):
+    fig.text(x, y, letter, fontsize=13, fontweight="bold", va="top", ha="left")
 
 
 def save_pub_figure(fig, stem, is_supp=False):
@@ -575,12 +573,13 @@ def build_figure1_spatiotemporal(meta, coh_rows, rec, fig_receipt):
     b_map = rec["06_matrix"]["per_genome_callable_breadth"]
 
     fig = plt.figure(figsize=(14.4, 9.2))
-    ax_a = fig.add_axes([0.04, 0.38, 0.485, 0.57])
-    ax_b = fig.add_axes([0.56, 0.58, 0.415, 0.37])
-    ax_c = fig.add_axes([0.08, 0.065, 0.435, 0.255])
-    ax_d = fig.add_axes([0.585, 0.065, 0.385, 0.44])
+    ax_a = fig.add_axes([0.040, 0.455, 0.475, 0.490])
+    ax_b = fig.add_axes([0.555, 0.455, 0.425, 0.490])
+    ax_c = fig.add_axes([0.055, 0.072, 0.460, 0.313])
+    ax_d = fig.add_axes([0.580, 0.072, 0.395, 0.313])
 
-    draw_coastlines(ax_a, coast, xlim=(-10.8, 19.3), ylim=(49.6, 60.5))
+    draw_coastlines(ax_a, coast, xlim=(-10.8, 19.3), ylim=(49.5, 61.0))
+    ax_a.set_anchor("NW")
 
     sites_macro = [
         (-2.796, 56.340, "s", 6.2, PAL["ancient_uk_human"], "St Andrews (KirkHill; n = 1)", 5.45, -0.05, "left"),
@@ -589,7 +588,7 @@ def build_figure1_spatiotemporal(meta, coh_rows, rec, fig_receipt):
         (-1.308, 51.063, "s", 7.6, PAL["ancient_uk_human"], "Winchester (n = 6 human + SGW_S3_1)", 0.65, -0.68, "left"),
         (-1.970, 50.691, "D", 7.2, PAL["modern_uk_squirrel"], "Brownsea Island (n = 9 M. leprae)", -0.55, -0.62, "right"),
         (-1.305, 50.690, "^", 6.2, PAL["outgroup_lepromatosis"], "", 0.0, 0.0, "left"),
-        (-3.650, 55.350, "^", 7.0, PAL["outgroup_lepromatosis"], "Scotland squirrels\n(n = 4 M. lepromatosis)", -0.55, 0.35, "right"),
+        (-3.650, 55.350, "^", 7.0, PAL["outgroup_lepromatosis"], "Scotland squirrels\n(n = 4 M. lepromatosis)", -0.55, 0.05, "right"),
         (-7.850, 53.350, "^", 6.6, PAL["outgroup_lepromatosis"], "Ireland squirrels\n(n = 2 M. lepromatosis)", 0.45, -0.65, "left"),
         (10.388, 55.396, "s", 6.2, PAL["medieval_europe_human"], "Odense (Jorgen_625; n = 1)", -0.55, 0.48, "right"),
         (11.510, 54.770, "s", 6.2, PAL["medieval_europe_human"], "Refshale (Refshale_16; n = 1)", 0.55, -0.38, "left"),
@@ -618,8 +617,11 @@ def build_figure1_spatiotemporal(meta, coh_rows, rec, fig_receipt):
         sp.set_edgecolor("#64748B")
         sp.set_linewidth(0.8)
 
-    ax_ins = fig.add_axes([0.052, 0.725, 0.195, 0.210])
+    fig.canvas.draw()
+    bb_a = ax_a.get_position()
+    ax_ins = fig.add_axes([bb_a.x0 + 0.011, bb_a.y1 - 0.196, 0.184, 0.185])
     draw_coastlines(ax_ins, coast, xlim=(-2.28, -1.00), ylim=(50.53, 51.17))
+    ax_ins.set_anchor("NW")
     ax_ins.plot(-1.298, 51.061, marker="s", ms=6.8, color=PAL["ancient_uk_human"], mec="white", mew=0.7, zorder=5)
     ax_ins.plot(-1.325, 51.064, marker="D", ms=6.0, color=PAL["ancient_uk_squirrel"], mec="white", mew=0.7, zorder=6)
     ax_ins.plot(-1.971, 50.691, marker="D", ms=7.2, color=PAL["modern_uk_squirrel"], mec="white", mew=0.7, zorder=6)
@@ -857,7 +859,7 @@ def build_figure1_spatiotemporal(meta, coh_rows, rec, fig_receipt):
         mlines.Line2D([], [], color=PAL["outgroup_lepromatosis"], marker="^", ls="None", ms=5.2, label="Squirrel M. lepromatosis (n = 7)"),
     ]
     ax_d.legend(handles=leg_d, loc="lower right", frameon=True, facecolor="white",
-                edgecolor="#CBD5E1", fontsize=6.3, framealpha=0.96)
+                edgecolor="#CBD5E1", fontsize=6.0, framealpha=0.96, labelspacing=0.32)
     ax_d.set_xscale("log")
     ax_d.set_xlim(0.22, 420.0)
     ax_d.set_ylim(-3.0, 105.0)
@@ -866,10 +868,10 @@ def build_figure1_spatiotemporal(meta, coh_rows, rec, fig_receipt):
     ax_d.grid(color="#E2E8F0", lw=0.45, ls=":")
     despine(ax_d)
 
-    panel_tag(fig, ax_a, "a", dx=-0.028, dy=0.018)
-    panel_tag(fig, ax_b, "b", dx=-0.028, dy=0.018)
-    panel_tag(fig, ax_c, "c", dx=-0.068, dy=0.022)
-    panel_tag(fig, ax_d, "d", dx=-0.052, dy=0.022)
+    panel_tag_xy(fig, 0.012, 0.972, "a")
+    panel_tag_xy(fig, 0.532, 0.972, "b")
+    panel_tag_xy(fig, 0.012, 0.412, "c")
+    panel_tag_xy(fig, 0.532, 0.412, "d")
 
     save_pub_figure(fig, "Figure1")
 
@@ -888,11 +890,11 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
     b3i_set = {t.name for t in b3i_clade.get_terminals()}
 
     fig = plt.figure(figsize=(14.5, 9.4))
-    ax_a = fig.add_axes([0.042, 0.56, 0.245, 0.39])
-    ax_b = fig.add_axes([0.322, 0.08, 0.250, 0.87])
-    ax_c = fig.add_axes([0.610, 0.43, 0.370, 0.52])
-    ax_d = fig.add_axes([0.072, 0.09, 0.220, 0.39])
-    ax_e = fig.add_axes([0.655, 0.075, 0.320, 0.285])
+    ax_a = fig.add_axes([0.042, 0.555, 0.245, 0.390])
+    ax_b = fig.add_axes([0.322, 0.080, 0.245, 0.865])
+    ax_c = fig.add_axes([0.610, 0.430, 0.365, 0.515])
+    ax_d = fig.add_axes([0.072, 0.105, 0.220, 0.380])
+    ax_e = fig.add_axes([0.655, 0.080, 0.320, 0.285])
 
     def draw_ml(ax, nd, xs, ys, lw_base=0.75):
         col = clade_cohort_color(nd, meta)
@@ -936,14 +938,15 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
     draw_ml(ax_b, in_clade, xs_b, ys_b, lw_base=0.72)
     b3i_ys = [ys_b[t] for t in b3i_clade.get_terminals()]
     max_xb = max(xs_b[t] for t in tips_b)
+    max_xb_3i = max(xs_b[t] for t in b3i_clade.get_terminals())
     ax_b.add_patch(mpatches.Rectangle(
-        (xs_b[b3i_clade] - 1.8e-6, min(b3i_ys) - 0.65),
-        (max_xb - xs_b[b3i_clade]) + 2.8e-5,
-        (max(b3i_ys) - min(b3i_ys)) + 1.3,
+        (xs_b[b3i_clade] - 1.8e-6, min(b3i_ys) - 0.52),
+        (max_xb_3i - xs_b[b3i_clade]) + 1.8e-5,
+        (max(b3i_ys) - min(b3i_ys)) + 1.04,
         facecolor="#F8FAFC", edgecolor="#0F766E", lw=0.85, ls="--", zorder=1
     ))
-    ax_b.text(xs_b[b3i_clade] + 2.3e-5, max(b3i_ys) - 0.9, "Branch 3I (n = 32; 100/93;\nenlarged in c)",
-              fontsize=6.4, fontweight="bold", color="#0F766E", va="top", ha="left",
+    ax_b.text(xs_b[b3i_clade] + 2.1e-5, max(b3i_ys) - 0.8, "Branch 3I (n = 32; 100/93;\nenlarged in c)",
+              fontsize=6.3, fontweight="bold", color="#0F766E", va="top", ha="left",
               bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#0F766E", lw=0.5, alpha=0.92), zorder=6)
     for t in tips_b:
         coh = meta.get(t.name, {}).get("cohort", "modern_global_human")
@@ -964,9 +967,10 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
     sq_mrca_c = b3i_clade.common_ancestor(sq_names)
     sq_ys_c = [ys_c[t] for t in sq_mrca_c.get_terminals()]
     max_xc = max(xs_c[t] for t in tips_c)
+    max_xc_sq = max(xs_c[t] for t in sq_mrca_c.get_terminals())
     ax_c.add_patch(mpatches.Rectangle(
         (xs_c[sq_mrca_c] - 0.9e-6, min(sq_ys_c) - 0.50),
-        (max_xc - xs_c[sq_mrca_c]) + 4.0e-5,
+        (max_xc_sq - xs_c[sq_mrca_c]) + 4.3e-5,
         (max(sq_ys_c) - min(sq_ys_c)) + 1.0,
         facecolor="#FEF2F2", edgecolor=PAL["modern_uk_squirrel"], lw=0.85, alpha=0.88, zorder=1
     ))
@@ -994,7 +998,7 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
             elif n_desc == 9:
                 dx, dy, ha = -0.8e-6, 0.58, "right"
             else:
-                dx, dy, ha = -0.5e-6, 0.55, "right"
+                dx, dy, ha = -1.6e-6, -0.58, "right"
             ax_c.text(xs_c[nd] + dx, ys_c[nd] + dy, txt, fontsize=6.2, fontweight="bold", color="#1E293B",
                       ha=ha, va="center", bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="#CBD5E1", lw=0.5, alpha=0.94), zorder=6)
     leg_handles = [
@@ -1008,7 +1012,7 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
                 frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=6.3, framealpha=0.96)
     ax_c.plot([5.5e-5, 6.5e-5], [22.0, 22.0], color="#0F172A", lw=1.5)
     ax_c.text(6.0e-5, 20.8, "1.0 x 10^-5 subst/site", fontsize=6.6, ha="center", color="#0F172A")
-    ax_c.set_xlim(-0.5e-5, max_xc + 4.6e-5)
+    ax_c.set_xlim(-0.75e-5, max_xc + 4.6e-5)
     ax_c.set_ylim(-1.0, len(tips_c) + 0.8)
     ax_c.axis("off")
 
@@ -1170,11 +1174,11 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
     ax_e.set_ylim(-0.55, 3.68)
     despine(ax_e)
 
-    panel_tag(fig, ax_a, "a", dx=-0.030, dy=0.018)
-    panel_tag(fig, ax_b, "b", dx=-0.025, dy=0.018)
-    panel_tag(fig, ax_c, "c", dx=-0.025, dy=0.018)
-    panel_tag(fig, ax_d, "d", dx=-0.062, dy=0.022)
-    panel_tag(fig, ax_e, "e", dx=-0.065, dy=0.022)
+    panel_tag_xy(fig, 0.012, 0.972, "a")
+    panel_tag_xy(fig, 0.298, 0.972, "b")
+    panel_tag_xy(fig, 0.588, 0.972, "c")
+    panel_tag_xy(fig, 0.012, 0.515, "d")
+    panel_tag_xy(fig, 0.588, 0.392, "e")
 
     save_pub_figure(fig, "Figure2")
 
@@ -1195,17 +1199,17 @@ def build_figure3_chronogram(meta, rec):
     b3i_mcc = find_mcc_mrca(root_mcc, b3i_targets)
 
     fig = plt.figure(figsize=(14.2, 9.2))
-    ax_a = fig.add_axes([0.045, 0.08, 0.395, 0.87])
-    ax_b = fig.add_axes([0.485, 0.39, 0.495, 0.56])
-    ax_c = fig.add_axes([0.555, 0.08, 0.415, 0.235])
+    ax_a = fig.add_axes([0.045, 0.080, 0.395, 0.865])
+    ax_b = fig.add_axes([0.485, 0.390, 0.485, 0.555])
+    ax_c = fig.add_axes([0.555, 0.080, 0.415, 0.235])
 
     tips_a = draw_mcc_tree(ax_a, root_mcc, meta, show_all_labels=True, label_fs=4.1, show_hpd_min_posterior=0.80)
     b3i_names_set = set(get_tips(b3i_mcc))
     b3i_ys = [t["y"] for t in tips_a if t["name"] in b3i_names_set]
     ax_a.add_patch(mpatches.Rectangle(
-        (b3i_mcc["date_ce"] - 180, min(b3i_ys) - 0.8),
+        (b3i_mcc["date_ce"] - 180, min(b3i_ys) - 0.48),
         (2020 - b3i_mcc["date_ce"]) + 680,
-        (max(b3i_ys) - min(b3i_ys)) + 1.6,
+        (max(b3i_ys) - min(b3i_ys)) + 0.96,
         facecolor="#F8FAFC", edgecolor="#0F766E", lw=0.85, ls="--", zorder=1
     ))
     ax_a.text(b3i_mcc["date_ce"] - 110, max(b3i_ys) - 1.5, "Branch 3I\n(enlarged in b)",
@@ -1217,7 +1221,7 @@ def build_figure3_chronogram(meta, rec):
     ax_a.text(r_med - 150, root_mcc["y"] + 2.6, f"Root median: {abs(r_med):.0f} BCE",
               fontsize=6.6, color="#1E293B", fontweight="bold", ha="right")
 
-    ax_a.set_xlim(-6450, 2680)
+    ax_a.set_xlim(-6450, 2780)
     ax_a.set_ylim(-2.5, len(tips_a) + 2.5)
     ax_a.set_xticks([-6000, -4000, -2000, 0, 1000, 2000])
     ax_a.set_xticklabels(["6000 BCE", "4000 BCE", "2000 BCE", "1 CE", "1000 CE", "2000 CE"], fontsize=7.2)
@@ -1233,7 +1237,7 @@ def build_figure3_chronogram(meta, rec):
     sq_ys_b = [t["y"] for t in tips_b if t["name"] in set(sq_names)]
     ax_b.add_patch(mpatches.Rectangle(
         (sq_mcc["date_ce"] - 45, min(sq_ys_b) - 0.52),
-        (3480 - (sq_mcc["date_ce"] - 45)),
+        (3535 - (sq_mcc["date_ce"] - 45)),
         (max(sq_ys_b) - min(sq_ys_b)) + 1.04,
         facecolor="#FEF2F2", edgecolor=PAL["modern_uk_squirrel"], lw=0.85, alpha=0.85, zorder=1
     ))
@@ -1254,11 +1258,11 @@ def build_figure3_chronogram(meta, rec):
     ax_b.axvspan(415, 1384, color="#CCFBF1", alpha=0.22, zorder=0)
     ax_b.axvspan(1500, 1600, color="#FEF3C7", alpha=0.35, zorder=0)
     ax_b.axvspan(1600, 1845, color="#F1F5F9", alpha=0.55, zorder=0)
-    ax_b.text(875, len(tips_b) - 0.15, "UK archaeological burials\n(415-1384 cal CE)",
+    ax_b.text(875, len(tips_b) + 0.05, "UK archaeological burials\n(415-1384 cal CE)",
               fontsize=6.0, color="#0F766E", ha="center", va="bottom", fontweight="bold")
-    ax_b.text(1545, len(tips_b) - 0.15, "16th-c.\ndecline",
+    ax_b.text(1540, len(tips_b) + 0.05, "16th-c.\ndecline",
               fontsize=5.7, color="#854D0E", ha="right", va="bottom", fontweight="bold")
-    ax_b.text(1635, len(tips_b) - 0.15, "Woodland\nbottleneck",
+    ax_b.text(1655, len(tips_b) + 0.05, "Woodland\nbottleneck",
               fontsize=5.7, color="#475569", ha="left", va="bottom", fontweight="bold")
 
     leg_b = [
@@ -1270,8 +1274,8 @@ def build_figure3_chronogram(meta, rec):
     ]
     ax_b.legend(handles=leg_b, loc="upper left", bbox_to_anchor=(0.01, 0.96), frameon=True,
                 facecolor="white", edgecolor="#CBD5E1", fontsize=6.3, framealpha=0.96)
-    ax_b.set_xlim(-1550, 3550)
-    ax_b.set_ylim(-1.2, len(tips_b) + 1.8)
+    ax_b.set_xlim(-1550, 3620)
+    ax_b.set_ylim(-1.2, len(tips_b) + 2.3)
     ax_b.set_xticks([-1500, -1000, -500, 1, 500, 1000, 1500, 2000])
     ax_b.set_xticklabels(["1500 BCE", "1000 BCE", "500 BCE", "1 CE", "500 CE", "1000 CE", "1500 CE", "2000 CE"], fontsize=7.0)
     ax_b.set_yticks([])
@@ -1313,9 +1317,9 @@ def build_figure3_chronogram(meta, rec):
     ax_c.grid(axis="x", color="#E2E8F0", lw=0.5, ls=":")
     despine(ax_c)
 
-    panel_tag(fig, ax_a, "a", dx=-0.032, dy=0.016)
-    panel_tag(fig, ax_b, "b", dx=-0.026, dy=0.016)
-    panel_tag(fig, ax_c, "c", dx=-0.095, dy=0.022)
+    panel_tag_xy(fig, 0.012, 0.972, "a")
+    panel_tag_xy(fig, 0.460, 0.972, "b")
+    panel_tag_xy(fig, 0.460, 0.342, "c")
 
     save_pub_figure(fig, "Figure3")
 
@@ -1543,9 +1547,9 @@ def build_figure4_chromosome(meta, events_bundle, fig_receipt):
     }
 
     fig = plt.figure(figsize=(14.3, 8.9))
-    ax_a = fig.add_axes([0.025, 0.06, 0.485, 0.88], projection="polar")
-    ax_b = fig.add_axes([0.565, 0.575, 0.405, 0.365])
-    ax_c = fig.add_axes([0.595, 0.080, 0.375, 0.330])
+    ax_a = fig.add_axes([0.020, 0.095, 0.490, 0.855], projection="polar")
+    ax_b = fig.add_axes([0.590, 0.575, 0.380, 0.370])
+    ax_c = fig.add_axes([0.590, 0.080, 0.380, 0.335])
 
     ax_a.set_theta_zero_location("N")
     ax_a.set_theta_direction(-1)
@@ -1655,7 +1659,7 @@ def build_figure4_chromosome(meta, events_bundle, fig_receipt):
         c0, c1 = max(st, W_LO) / 1e3, min(en, W_HI) / 1e3
         ax_b.add_patch(mpatches.Rectangle((c0, -0.24), c1 - c0, 0.48, facecolor="#FCE7F3",
                                           edgecolor=PAL["ancient_uk_squirrel"], lw=0.75, ls="--", zorder=3))
-    ax_b.text(2264.5, -0.34, "3 pseudogenes\n(0 SNPs)", ha="center", va="top",
+    ax_b.text(2265.4, -0.34, "3 pseudogenes\n(0 SNPs)", ha="center", va="top",
               fontsize=5.5, fontweight="bold", color=PAL["ancient_uk_squirrel"])
     ax_b.text(2286.6, -0.34, "2 pseudogenes\n(0 SNPs)", ha="center", va="top",
               fontsize=5.5, fontweight="bold", color=PAL["ancient_uk_squirrel"])
@@ -1737,9 +1741,9 @@ def build_figure4_chromosome(meta, events_bundle, fig_receipt):
     ax_c.set_xlabel("Share of mapped substitutions across genome compartments (%)", fontsize=7.6)
     despine(ax_c)
 
-    panel_tag(fig, ax_a, "a", dx=-0.012, dy=0.020)
-    panel_tag(fig, ax_b, "b", dx=-0.052, dy=0.020)
-    panel_tag(fig, ax_c, "c", dx=-0.082, dy=0.055)
+    panel_tag_xy(fig, 0.012, 0.972, "a")
+    panel_tag_xy(fig, 0.515, 0.972, "b")
+    panel_tag_xy(fig, 0.515, 0.482, "c")
 
     save_pub_figure(fig, "Figure4")
 
@@ -1748,11 +1752,11 @@ def build_figure5_regime(meta, rec, conf):
     per_tree_rates, ratios_sq_mod, ratios_sq_anc = extract_ucld_posterior_rate_samples(meta)
 
     fig = plt.figure(figsize=(13.8, 8.8))
-    ax_a = fig.add_axes([0.135, 0.56, 0.345, 0.38])
-    ax_b = fig.add_axes([0.565, 0.56, 0.405, 0.38])
-    ax_c = fig.add_axes([0.165, 0.09, 0.315, 0.37])
-    ax_d1 = fig.add_axes([0.560, 0.09, 0.175, 0.37])
-    ax_d2 = fig.add_axes([0.802, 0.09, 0.168, 0.37])
+    ax_a = fig.add_axes([0.162, 0.565, 0.318, 0.380])
+    ax_b = fig.add_axes([0.565, 0.565, 0.405, 0.380])
+    ax_c = fig.add_axes([0.162, 0.085, 0.318, 0.375])
+    ax_d1 = fig.add_axes([0.565, 0.085, 0.172, 0.375])
+    ax_d2 = fig.add_axes([0.802, 0.085, 0.168, 0.375])
 
     rate_summary = rec["10_regime"]["posterior_clade_rates"]["clade_rates_subst_per_site_per_year"]
     cohorts_a = [
@@ -1788,7 +1792,7 @@ def build_figure5_regime(meta, rec, conf):
     ax_a.grid(axis="x", color="#E2E8F0", lw=0.5, ls=":")
     despine(ax_a)
 
-    ax_ai = fig.add_axes([0.335, 0.770, 0.142, 0.160])
+    ax_ai = fig.add_axes([0.340, 0.775, 0.136, 0.160])
     xr = np.linspace(0.15, 1.45, 250)
     for arr_r, col in [(ratios_sq_mod, PAL["modern_uk_squirrel"]), (ratios_sq_anc, PAL["ancient_uk_human"])]:
         kde_r = stats.gaussian_kde(arr_r[(arr_r > 0.05) & (arr_r < 1.8)], bw_method=0.22)
@@ -1848,7 +1852,7 @@ def build_figure5_regime(meta, rec, conf):
     ax_b.set_xlabel("Clock specification and clustered DRT rank (25M steps/chain)", fontsize=7.8)
     despine(ax_b)
 
-    ax_bi = fig.add_axes([0.642, 0.722, 0.160, 0.155])
+    ax_bi = fig.add_axes([0.642, 0.764, 0.160, 0.136])
     t_ml = Phylo.read(os.path.join(V2, "tree/leprae_ml.rooted.nwk"), "newick")
     og_set = {k for k, v in meta.items() if v["cohort"] == "outgroup_lepromatosis"}
     in_tips = [t for t in t_ml.get_terminals() if t.name not in og_set and meta.get(t.name, {}).get("dmid") is not None]
@@ -1956,10 +1960,10 @@ def build_figure5_regime(meta, rec, conf):
     ax_d2.set_ylabel("C>T or G>A transition\nshare of substitutions (%)", fontsize=7.6)
     despine(ax_d2)
 
-    panel_tag(fig, ax_a, "a", dx=-0.105, dy=0.022)
-    panel_tag(fig, ax_b, "b", dx=-0.055, dy=0.022)
-    panel_tag(fig, ax_c, "c", dx=-0.135, dy=0.022)
-    panel_tag(fig, ax_d1, "d", dx=-0.065, dy=0.022)
+    panel_tag_xy(fig, 0.012, 0.972, "a")
+    panel_tag_xy(fig, 0.505, 0.972, "b")
+    panel_tag_xy(fig, 0.012, 0.488, "c")
+    panel_tag_xy(fig, 0.505, 0.488, "d")
 
     save_pub_figure(fig, "Figure5")
 
@@ -1967,9 +1971,9 @@ def build_figure5_regime(meta, rec, conf):
 def build_supp_figures(meta, rec):
 
     fig1 = plt.figure(figsize=(13.2, 5.4))
-    ax1 = fig1.add_axes([0.08, 0.14, 0.27, 0.78])
-    ax2 = fig1.add_axes([0.42, 0.14, 0.25, 0.78])
-    ax3 = fig1.add_axes([0.74, 0.14, 0.23, 0.78])
+    ax1 = fig1.add_axes([0.080, 0.155, 0.270, 0.765])
+    ax2 = fig1.add_axes([0.420, 0.155, 0.250, 0.765])
+    ax3 = fig1.add_axes([0.740, 0.155, 0.230, 0.765])
 
     sgw = rec["sgw_s3_1_canonical_snp_placement"]
     all_top = list(reversed(sgw["closest_on_all_primary_variable_snps"]))
@@ -2024,9 +2028,9 @@ def build_supp_figures(meta, rec):
     ax3.set_ylabel("Posterior root tree height (kyr; median and 95% HPD)", fontsize=7.6)
     despine(ax3)
 
-    panel_tag(fig1, ax1, "a", dx=-0.055, dy=0.025)
-    panel_tag(fig1, ax2, "b", dx=-0.045, dy=0.025)
-    panel_tag(fig1, ax3, "c", dx=-0.048, dy=0.025)
+    panel_tag_xy(fig1, 0.018, 0.968, "a")
+    panel_tag_xy(fig1, 0.368, 0.968, "b")
+    panel_tag_xy(fig1, 0.688, 0.968, "c")
     save_pub_figure(fig1, "FigureS1", is_supp=True)
 
     fig2 = plt.figure(figsize=(13.8, 8.6))
@@ -2060,15 +2064,15 @@ def build_supp_figures(meta, rec):
         ax_cur.set_xlabel(x_caption, fontsize=7.8)
         ax_cur.grid(axis="x", color="#E2E8F0", lw=0.5, ls=":")
         despine(ax_cur, top=True, right=True, left=True, bottom=False)
-    panel_tag(fig2, axs2_a, "a", dx=-0.032, dy=0.016)
-    panel_tag(fig2, axs2_b, "b", dx=-0.032, dy=0.016)
+    panel_tag_xy(fig2, 0.012, 0.972, "a")
+    panel_tag_xy(fig2, 0.495, 0.972, "b")
     save_pub_figure(fig2, "FigureS2", is_supp=True)
 
     fig3 = plt.figure(figsize=(13.4, 7.6))
-    ax3_a = fig3.add_axes([0.075, 0.56, 0.41, 0.37])
-    ax3_b = fig3.add_axes([0.565, 0.56, 0.40, 0.37])
-    ax3_c = fig3.add_axes([0.075, 0.10, 0.41, 0.36])
-    ax3_d = fig3.add_axes([0.565, 0.10, 0.40, 0.36])
+    ax3_a = fig3.add_axes([0.080, 0.565, 0.400, 0.365])
+    ax3_b = fig3.add_axes([0.580, 0.565, 0.390, 0.365])
+    ax3_c = fig3.add_axes([0.080, 0.100, 0.400, 0.365])
+    ax3_d = fig3.add_axes([0.580, 0.100, 0.390, 0.365])
 
     s1_post = read_beast_log_col(os.path.join(V2, "beast/leprae_ucld_s1.log"), "posterior", burnin=0.20)
     s2_post = read_beast_log_col(os.path.join(V2, "beast/leprae_ucld_s2.log"), "posterior", burnin=0.20)
@@ -2096,7 +2100,7 @@ def build_supp_figures(meta, rec):
 
     ax3_c.plot(x_s1[::thin], s1_mrca[::thin], color=PAL["modern_uk_squirrel"], lw=0.55, alpha=0.80)
     ax3_c.plot(x_s2[::thin], s2_mrca[::thin], color=PAL["ancient_uk_human"], lw=0.55, alpha=0.80)
-    ax3_c.set_ylim(1350, 2020)
+    ax3_c.set_ylim(1250, 2025)
     ax3_c.set_xlabel("Post-burn-in MCMC state (millions of generations)", fontsize=7.6)
     ax3_c.set_ylabel("Brownsea squirrel tMRCA (calendar year CE)", fontsize=7.6)
     despine(ax3_c)
@@ -2132,10 +2136,10 @@ def build_supp_figures(meta, rec):
     ax3_d.legend(loc="lower right", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=6.4)
     despine(ax3_d)
 
-    panel_tag(fig3, ax3_a, "a", dx=-0.052, dy=0.022)
-    panel_tag(fig3, ax3_b, "b", dx=-0.052, dy=0.022)
-    panel_tag(fig3, ax3_c, "c", dx=-0.052, dy=0.022)
-    panel_tag(fig3, ax3_d, "d", dx=-0.075, dy=0.022)
+    panel_tag_xy(fig3, 0.018, 0.968, "a")
+    panel_tag_xy(fig3, 0.496, 0.968, "b")
+    panel_tag_xy(fig3, 0.018, 0.495, "c")
+    panel_tag_xy(fig3, 0.496, 0.495, "d")
     save_pub_figure(fig3, "FigureS3", is_supp=True)
 
 
