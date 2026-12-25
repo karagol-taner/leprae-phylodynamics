@@ -1,0 +1,1374 @@
+{
+  "ancient_cds_confound_pre_hkmask": {
+    "ancient_internal_N": 6,
+    "ancient_internal_S": 2,
+    "ancient_internal_cds_pseudo_density_ratio": 0.6036,
+    "ancient_internal_dnds": 1.0252,
+    "ancient_internal_pseudo": 4,
+    "ancient_internal_total": 14,
+    "gc96_jds097_cds_pseudo_density_ratio": 20.2211,
+    "gc96_jds097_terminal_N": 12,
+    "gc96_jds097_terminal_S": 122,
+    "gc96_jds097_terminal_dnds": 0.0336,
+    "gc96_jds097_terminal_pseudo": 2,
+    "gc96_jds097_terminal_total": 140,
+    "gc96_private_singletons_pre_hkmask": 88,
+    "gc96_rpoc_snps_pre_hkmask": 14,
+    "jds097_private_singletons_pre_hkmask": 36,
+    "jds097_rpob_rpoc_snps_pre_hkmask": 12,
+    "other13_cds_pseudo_density_ratio": 0.9658,
+    "other_13_ancient_count": 13,
+    "other_13_ancient_terminal_N": 35,
+    "other_13_ancient_terminal_S": 45,
+    "other_13_ancient_terminal_dnds": 0.2658,
+    "other_13_ancient_terminal_pseudo": 25,
+    "other_13_ancient_terminal_total": 151,
+    "pooled_ancient_pre_hkmask": {
+      "C_to_T_or_G_to_A": 94,
+      "N": 53,
+      "S": 169,
+      "c_to_t_transition_fraction": 0.3082,
+      "cds_subst_per_mb": 132.1178,
+      "cds_to_pseudogene_density_ratio": 2.1711,
+      "dN_over_dS": 0.1072,
+      "intergenic": 51,
+      "pseudo": 31,
+      "pseudogene_subst_per_mb": 60.8538,
+      "stop": 1,
+      "total_subst": 305
+    },
+    "unmasked_cds_bp_pre_hkmask": 1687888,
+    "unmasked_pseudo_bp_pre_hkmask": 509418
+  },
+  "gc96_jds097_terminal_events_pre_hkmask": [
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "serS",
+      "pos1": 102934,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0115",
+      "pos1": 155545,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0115",
+      "pos1": 155563,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "clpC1",
+      "pos1": 306788,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "clpC1",
+      "pos1": 307676,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "clpC1",
+      "pos1": 307745,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "clpC1",
+      "pos1": 307826,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "mfd",
+      "pos1": 330142,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "mfd",
+      "pos1": 330157,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "mfd",
+      "pos1": 330157,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "groL",
+      "pos1": 406708,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "groL",
+      "pos1": 473812,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "groL",
+      "pos1": 473821,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "pseudo",
+      "codon_pos": null,
+      "gene": "ML0422",
+      "pos1": 522440,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pdxS",
+      "pos1": 551012,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pdxS",
+      "pos1": 551024,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pdxS",
+      "pos1": 551042,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "thrS",
+      "pos1": 556628,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "intergenic",
+      "codon_pos": null,
+      "gene": "",
+      "pos1": 610900,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "sufB",
+      "pos1": 718960,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "sufB",
+      "pos1": 718990,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "sufB",
+      "pos1": 720710,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "sufB",
+      "pos1": 720712,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "sufB",
+      "pos1": 720775,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "sufB",
+      "pos1": 720778,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "hisN",
+      "pos1": 799280,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "intergenic",
+      "codon_pos": null,
+      "gene": "",
+      "pos1": 819794,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ahcY",
+      "pos1": 914327,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ahcY",
+      "pos1": 914336,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ahcY",
+      "pos1": 914360,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "secA",
+      "pos1": 922240,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "secA",
+      "pos1": 922714,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "secA",
+      "pos1": 923389,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "secA",
+      "pos1": 923392,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "secA",
+      "pos1": 923647,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "secA",
+      "pos1": 923670,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0826",
+      "pos1": 979449,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0826",
+      "pos1": 979455,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0826",
+      "pos1": 979455,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0826",
+      "pos1": 979479,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "intergenic",
+      "codon_pos": null,
+      "gene": "",
+      "pos1": 1001822,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "lipA",
+      "pos1": 1021135,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "lipA",
+      "pos1": 1021159,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "lipA",
+      "pos1": 1021162,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "qcrB",
+      "pos1": 1044670,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "qcrB",
+      "pos1": 1044678,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML0896",
+      "pos1": 1062693,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "N",
+      "codon_pos": 1,
+      "gene": "ML1009",
+      "pos1": 1179578,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1022",
+      "pos1": 1189626,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1022",
+      "pos1": 1189647,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1022",
+      "pos1": 1189662,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1022",
+      "pos1": 1189686,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1022",
+      "pos1": 1189860,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1095",
+      "pos1": 1260751,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1095",
+      "pos1": 1260757,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rho",
+      "pos1": 1324515,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rho",
+      "pos1": 1324518,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "arc",
+      "pos1": 1569371,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "arc",
+      "pos1": 1569377,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "arc",
+      "pos1": 1569461,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "arc",
+      "pos1": 1569470,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "arc",
+      "pos1": 1569497,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pafA",
+      "pos1": 1580118,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pafA",
+      "pos1": 1580148,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "pafA",
+      "pos1": 1580151,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrB",
+      "pos1": 1663425,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668486,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668501,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668534,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668537,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668573,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668576,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668582,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "uvrA",
+      "pos1": 1668591,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 3,
+      "gene": "ML1472",
+      "pos1": 1771154,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "infB",
+      "pos1": 1881506,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "infB",
+      "pos1": 1881532,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "infB",
+      "pos1": 1881540,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsB",
+      "pos1": 1923394,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsB",
+      "pos1": 1923442,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsB",
+      "pos1": 1923697,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsB",
+      "pos1": 1923745,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsB",
+      "pos1": 1923748,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "ML1639",
+      "pos1": 1976158,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1657",
+      "pos1": 1997938,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "ML1696",
+      "pos1": 2044724,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1696",
+      "pos1": 2044752,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1696",
+      "pos1": 2044764,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "ML1696",
+      "pos1": 2045164,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 1,
+      "gene": "ML1696",
+      "pos1": 2045165,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1696",
+      "pos1": 2045904,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1711",
+      "pos1": 2064234,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "N",
+      "codon_pos": 1,
+      "gene": "ctaD",
+      "pos1": 2086083,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsJ",
+      "pos1": 2243765,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsJ",
+      "pos1": 2243765,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsJ",
+      "pos1": 2243774,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpsJ",
+      "pos1": 2243783,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "tuf",
+      "pos1": 2256012,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "rpoC",
+      "pos1": 2269578,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2269594,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2270575,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2270608,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2270623,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2271604,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "N",
+      "codon_pos": 2,
+      "gene": "rpoC",
+      "pos1": 2271884,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272216,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "N",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272252,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272261,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272837,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "N",
+      "codon_pos": 1,
+      "gene": "rpoC",
+      "pos1": 2272839,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272921,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272924,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272939,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272957,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2272990,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2273005,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2273014,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoC",
+      "pos1": 2273029,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2273605,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2273650,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "rpoB",
+      "pos1": 2273700,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275537,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275549,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275549,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275558,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275558,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275603,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 1,
+      "gene": "rpoB",
+      "pos1": 2275656,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275657,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2275678,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "rpoB",
+      "pos1": 2276422,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML1945",
+      "pos1": 2331908,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "intergenic",
+      "codon_pos": null,
+      "gene": "",
+      "pos1": 2356930,
+      "tip_name": "JDS097"
+    },
+    {
+      "class": "pseudo",
+      "codon_pos": null,
+      "gene": "ML_RS18140",
+      "pos1": 2548873,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "hemB",
+      "pos1": 2894399,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "hemB",
+      "pos1": 2894411,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "dnaK",
+      "pos1": 2972082,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "dnaK",
+      "pos1": 2972178,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "dnaK",
+      "pos1": 2972190,
+      "tip_name": "GC96"
+    },
+    {
+      "class": "S",
+      "codon_pos": 3,
+      "gene": "ML2501",
+      "pos1": 2982163,
+      "tip_name": "JDS097"
+    }
+  ],
+  "pre_hkmask_callable_bp": 3123316,
+  "pre_hkmask_rtt": {
+    "correlation_r": 0.099363,
+    "ingroup_tips": 116,
+    "p_value_10000_permutations": 0.036496,
+    "r_squared": 0.009873,
+    "slope_subst_per_site_per_year": 2.6475720835015713e-09,
+    "x_intercept_tmrca_ce": -5386.31
+  },
+  "rpo_window_pre_hkmask": {
+    "flanking_pseudogenes_in_window": 5,
+    "gc96_jds097_events": [
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "tuf",
+        "pos1": 2256012
+      },
+      {
+        "class": "S",
+        "codon_pos": 1,
+        "gene": "rpoC",
+        "pos1": 2269578
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2269594
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2270575
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2270608
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2270623
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2271604
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "rpoC",
+        "pos1": 2271884
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272216
+      },
+      {
+        "class": "N",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272252
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272261
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272837
+      },
+      {
+        "class": "N",
+        "codon_pos": 1,
+        "gene": "rpoC",
+        "pos1": 2272839
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272921
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272924
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272939
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272957
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272990
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2273005
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2273014
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2273029
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2273605
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2273650
+      },
+      {
+        "class": "S",
+        "codon_pos": 1,
+        "gene": "rpoB",
+        "pos1": 2273700
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275537
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275549
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275549
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275558
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275558
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275603
+      },
+      {
+        "class": "S",
+        "codon_pos": 1,
+        "gene": "rpoB",
+        "pos1": 2275656
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275657
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275678
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2276422
+      }
+    ],
+    "other_114_events": [
+      {
+        "class": "intergenic",
+        "codon_pos": null,
+        "gene": "",
+        "pos1": 2262702
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "ML1889",
+        "pos1": 2268391
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "ML1889",
+        "pos1": 2268667
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "rpoC",
+        "pos1": 2269376
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2269690
+      },
+      {
+        "class": "N",
+        "codon_pos": 1,
+        "gene": "rpoC",
+        "pos1": 2269917
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "rpoC",
+        "pos1": 2269922
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "rpoC",
+        "pos1": 2271752
+      },
+      {
+        "class": "N",
+        "codon_pos": 1,
+        "gene": "rpoC",
+        "pos1": 2272122
+      },
+      {
+        "class": "S",
+        "codon_pos": 1,
+        "gene": "rpoC",
+        "pos1": 2272203
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoC",
+        "pos1": 2272951
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2273650
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275471
+      },
+      {
+        "class": "S",
+        "codon_pos": 3,
+        "gene": "rpoB",
+        "pos1": 2275549
+      },
+      {
+        "class": "N",
+        "codon_pos": 1,
+        "gene": "rpoB",
+        "pos1": 2276208
+      },
+      {
+        "class": "intergenic",
+        "codon_pos": null,
+        "gene": "",
+        "pos1": 2281414
+      },
+      {
+        "class": "N",
+        "codon_pos": 3,
+        "gene": "ML1898",
+        "pos1": 2283226
+      },
+      {
+        "class": "N",
+        "codon_pos": 1,
+        "gene": "mmaA1",
+        "pos1": 2284675
+      },
+      {
+        "class": "intergenic",
+        "codon_pos": null,
+        "gene": "",
+        "pos1": 2288705
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "ML_RS09710",
+        "pos1": 2289728
+      },
+      {
+        "class": "N",
+        "codon_pos": 2,
+        "gene": "nusG",
+        "pos1": 2292331
+      }
+    ],
+    "window_end_bp": 2293000,
+    "window_kb": 38.0,
+    "window_start_bp": 2255000
+  }
+}

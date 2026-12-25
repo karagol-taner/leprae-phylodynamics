@@ -1,0 +1,26 @@
+individual	date_min	date_max	source
+SK2	1268	1283	Mendum 2014 BMC Genomics 15:270 Table 1 & Table 3 (95% cal CE); Schuenemann 2013
+SK8	1010	1160	Mendum 2014 BMC Genomics 15:270 Table 1 & Table 3 (95% cal CE); Schuenemann 2013
+SK14	955	1033	Mendum 2014 BMC Genomics 15:270 Table 1 & Results (95% cal CE)
+3077	1032	1155	Mendum 2014 BMC Genomics 15:270 Table 3 (95% cal CE); Schuenemann 2013 Sigtuna Sweden
+Refshale_16	1046	1163	Mendum 2014 BMC Genomics 15:270 Table 3 (95% cal CE); Schuenemann 2013 Refshale Denmark
+Jorgen_625	1293	1386	Mendum 2014 BMC Genomics 15:270 Table 3 (95% cal CE); Schuenemann 2013 Odense Denmark
+MMW_H50	960	1150	Urban 2024 Curr Biol 34:2221 & Roffey 2012 St Mary Magdalen Winchester North Cemetery phase
+MMW_H80	960	1150	Urban 2024 Curr Biol 34:2221 & Roffey 2012 St Mary Magdalen Winchester North Cemetery phase
+MMW_H94	960	1150	Urban 2024 Curr Biol 34:2221 & Roffey 2012 St Mary Magdalen Winchester North Cemetery phase
+SGW_S3_1	1050	1225	Urban 2024 Curr Biol 34:2221 Staple Gardens Winchester Phase 5 furrier pit cal CE window
+GC96	415	545	Schuenemann 2018 PLoS Pathog 14:e1006997 Great Chesterford UK (95% cal CE)
+EDI006	575	650	Pfrengle 2021 BMC Biol 19:220 Table 1 Edix Hill Cambridgeshire UK (95% cal CE)
+KirkHill	1030	1155	Pfrengle 2021 BMC Biol 19:220 Table 1 Kirk Hill St Andrews Scotland UK (95% cal CE)
+CHRY023	1034	1162	Pfrengle 2021 BMC Biol 19:220 Table 1 Cherry Hinton Cambridge UK (95% cal CE)
+CHRY044	1034	1175	Pfrengle 2021 BMC Biol 19:220 Table 1 Cherry Hinton Cambridge UK (95% cal CE)
+JDS097	1231	1384	Pfrengle 2021 BMC Biol 19:220 Table 1 Hospital of St John Cambridge UK (95% cal CE)
+Brw15-1	2010	2010	Avanzi 2016 PRJNA325727 BioSample SAMN05251176 collection_date=2010
+Brw15-5	2013	2013	Avanzi 2016 PRJNA325727 BioSample SAMN05251177 collection_date=2013
+Brw15-6	2010	2015	Avanzi 2016 Science 354:744 Brownsea necropsy survey window (BioSample SAMN05251178 collection_date missing)
+Brw15-10	2012	2012	Avanzi 2016 PRJNA325727 BioSample SAMN05251179 collection_date=2012
+Brw15-12	2012	2012	Avanzi 2016 PRJNA325727 BioSample SAMN05251180 collection_date=2012
+Brw15-13	2012	2012	Avanzi 2016 PRJNA325727 BioSample SAMN05251181 collection_date=2012
+Brw15-17	2010	2015	Avanzi 2016 Science 354:744 Brownsea necropsy survey window (BioSamples SAMN05251182/83 collection_date missing)
+Brw15-20	2015	2015	Benjak 2018 Nat Commun 9:352 Data S1 (Brw15-20M2=2015); Avanzi 2016 PRJNA325727
+Brw15-25	2015	2015	Avanzi 2016 PRJNA325727 BioSamples SAMN05251185/86 collection_date=2015

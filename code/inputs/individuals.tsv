@@ -1,0 +1,36 @@
+sample_alias	individual	action	decision_source
+Brw15-17L	Brw15-17	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251182: liver tissue of Brownsea squirrel isolate Brw15-17
+Brw15-17M	Brw15-17	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251183: muzzle skin of Brownsea squirrel isolate Brw15-17
+Brw15-25E	Brw15-25	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251185: pinna skin of Brownsea squirrel isolate Brw15-25
+Brw15-25M	Brw15-25	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251186: muzzle skin of Brownsea squirrel isolate Brw15-25
+Brw15-1E	Brw15-1	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251176: Brownsea squirrel isolate Brw15-1
+Brw15-5E	Brw15-5	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251177: Brownsea squirrel isolate Brw15-5
+Brw15-6M2	Brw15-6	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251178: Brownsea squirrel isolate Brw15-6
+Brw15-10M	Brw15-10	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251179: Brownsea squirrel isolate Brw15-10
+Brw15-12M	Brw15-12	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251180: Brownsea squirrel isolate Brw15-12
+Brw15-13L	Brw15-13	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251181: Brownsea squirrel isolate Brw15-13
+Brw15-20M	Brw15-20	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251184: Brownsea squirrel isolate Brw15-20
+IoW-E	IoW	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251187: pinna of Isle of Wight squirrel isolate M1960/270411
+IoW-T	IoW	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251188: tail of Isle of Wight squirrel isolate M1960/270411
+R13/11-E	R13_11	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251189: pinna of Moray squirrel isolate R13/11 (slash sanitized)
+R13/11-M	R13_11	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251190: muzzle of Moray squirrel isolate R13/11 (slash sanitized)
+R23/12-H	R23_12	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251191: hindlimb of Pitlochry squirrel isolate R23/12 (slash sanitized)
+R30/13-E2	R30_13	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251192: pinna of Aberdeenshire squirrel isolate R30/13 (slash sanitized)
+R30/13-H	R30_13	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251193: hindlimb of Aberdeenshire squirrel isolate R30/13 (slash sanitized)
+R30/13-M	R30_13	merge	Avanzi 2016 PRJNA325727 BioSample SAMN05251194: muzzle of Aberdeenshire squirrel isolate R30/13 (slash sanitized)
+Refshale_16(bone)	Refshale_16	merge	Schuenemann 2013 PRJNA200950: bone library of skeleton Refshale_16
+Refshale_16(tooth)	Refshale_16	merge	Schuenemann 2013 PRJNA200950: tooth capture libraries of skeleton Refshale_16
+Refshale_16_Kiel	Refshale_16	merge	Schuenemann 2013 PRJNA200950: Kiel library of skeleton Refshale_16
+MMW_H50_1	MMW_H50	merge	Urban 2024 PRJNA1021938 SAMN39973114: Skeleton 50 upper left canine captured genome
+MMW_H50_2	MMW_H50	exclude_screen	Urban 2024 PRJNA1021938 SAMN39973115: Skeleton 50 dental calculus un-enriched shotgun screen
+MMW_H50_3	MMW_H50	exclude_screen	Urban 2024 PRJNA1021938 SAMN39973116: Skeleton 50 right fifth metatarsal un-enriched shotgun screen
+MMW_H80_1	MMW_H80	merge	Urban 2024 PRJNA1021938 SAMN39973125: Skeleton 80 upper left central incisor captured genome
+MMW_H80_2	MMW_H80	exclude_screen	Urban 2024 PRJNA1021938 SAMN39973126: Skeleton 80 distal hand phalanx un-enriched shotgun screen
+MMW_H94_1	MMW_H94	merge	Urban 2024 PRJNA1021938 SAMN39973131: Skeleton 94 upper right central incisor captured genome
+MMW_H94_2	MMW_H94	exclude_screen	Urban 2024 PRJNA1021938 SAMN39973132: Skeleton 94 left fifth metatarsal un-enriched shotgun screen
+CHRY023_ML1_lep_udg	CHRY023	merge	Pfrengle 2021 PRJNA721828: Cherry Hinton burial CHRY023 UDG-captured library ML1
+CHRY023_ML9_lep_udg	CHRY023	merge	Pfrengle 2021 PRJNA721828: Cherry Hinton burial CHRY023 UDG-captured library ML9
+CHRY044_ML10_lep_udg	CHRY044	merge	Pfrengle 2021 PRJNA721828: Cherry Hinton burial CHRY044 UDG-captured library ML10
+EDI006_ML1.1_lep_udg	EDI006	merge	Pfrengle 2021 PRJNA721828: Edix Hill burial EDI006 UDG-captured library ML1.1
+JDS097_ML11_lep_udg	JDS097	merge	Pfrengle 2021 PRJNA721828: Hospital of St John Cambridge burial JDS097 UDG-captured library ML11
+KirkHill_lep_udg	KirkHill	merge	Pfrengle 2021 PRJNA721828: Kirk Hill St Andrews Scotland burial UDG-captured libraries

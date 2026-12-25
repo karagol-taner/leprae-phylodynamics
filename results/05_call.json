@@ -1,0 +1,11 @@
+{
+  "callable_bp": 3123316,
+  "callable_intervals": 438,
+  "calling_mode": "mpileup_R",
+  "genomes": 126,
+  "mask": "mask/excluded.bed",
+  "min_baseq": 30,
+  "min_mapq": 30,
+  "skip_indels": true,
+  "variants_only": false
+}

@@ -1,0 +1,57 @@
+{
+  "ancient_cds_confound": {
+    "ancient_internal_N": 4,
+    "ancient_internal_S": 2,
+    "ancient_internal_dnds": 0.6863,
+    "ancient_internal_pseudo": 4,
+    "ancient_internal_total": 12,
+    "gc96_jds097_terminal_N": 2,
+    "gc96_jds097_terminal_S": 5,
+    "gc96_jds097_terminal_dnds": 0.1373,
+    "gc96_jds097_terminal_pseudo": 2,
+    "gc96_jds097_terminal_total": 13,
+    "other_13_ancient_count": 13,
+    "other_13_ancient_terminal_N": 32,
+    "other_13_ancient_terminal_S": 28,
+    "other_13_ancient_terminal_dnds": 0.3921,
+    "other_13_ancient_terminal_pseudo": 25,
+    "other_13_ancient_terminal_total": 131
+  },
+  "brownsea_crown_exclusive_synapomorphies": 19,
+  "brownsea_founder_barcode_positions": [
+    21959,
+    345033,
+    739991,
+    1648776,
+    1924059
+  ],
+  "brownsea_synapomorphies_called_ancestral_in_sgw": 7,
+  "curation_flow_exclusion_categories": {
+    "Excl: Low-depth (<1x) screens": 66,
+    "Excl: Negative controls": 44,
+    "Excl: Non-UK continental survey": 190,
+    "Excl: Passaged / nth / duplicate": 45
+  },
+  "diagnostic_3i_barcode_positions": [
+    15985,
+    48196,
+    1113923,
+    1329459,
+    1466041,
+    1585800,
+    1900006,
+    1928719
+  ],
+  "rpo_operon_window": {
+    "flanking_pseudogenes_in_window": 5,
+    "gc96_jds097_genomewide_synonymous_third_pos": 115,
+    "gc96_jds097_pseudogene_snps_in_window": 0,
+    "gc96_jds097_snps_in_window": 34,
+    "gc96_jds097_snps_in_window_after_hkmask": 0,
+    "gc96_jds097_third_codon_in_window": 29,
+    "other_114_genomes_snps_in_window": 21,
+    "window_end_bp": 2293000,
+    "window_kb": 38.0,
+    "window_start_bp": 2255000
+  }
+}

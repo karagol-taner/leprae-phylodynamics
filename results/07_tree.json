@@ -1,0 +1,48 @@
+{
+  "constant_sites_passed": {
+    "A": 567610,
+    "C": 787357,
+    "G": 796657,
+    "T": 570423
+  },
+  "input_signature_sha256": "a4bc525ab00f70b1985e3117e8f4105d17fc10a0c5f892469be94abfe10405d1",
+  "lowcov_sensitivity_tree": {
+    "input_signature_sha256": "1798b8a2f1e4cd976bbfaec9cb8ad9baed9b21eced3d4a7d9504a134a0dcdccd",
+    "report": "tree/leprae_ml_with_lowcov.iqtree",
+    "treefile": "tree/leprae_ml_with_lowcov.treefile"
+  },
+  "outgroup": [
+    "IoW",
+    "Ir25",
+    "Ir36",
+    "M406616",
+    "R13_11",
+    "R23_12",
+    "R30_13"
+  ],
+  "report": "tree/leprae_ml.iqtree",
+  "root_to_tip_regression": {
+    "correlation_r": 0.261305,
+    "excluded_tips": [],
+    "ingroup_tips": 116,
+    "p_value_10000_permutations": 0.0001,
+    "r_squared": 0.06828,
+    "role": "descriptive_heuristic_prescreen_tips_share_ancestry",
+    "slope_subst_per_site_per_year": 6.773130150720078e-09,
+    "x_intercept_tmrca_ce": -918.48
+  },
+  "root_to_tip_regression_114_no_crossmap_tips": {
+    "correlation_r": 0.247195,
+    "excluded_tips": [
+      "GC96",
+      "JDS097"
+    ],
+    "ingroup_tips": 114,
+    "p_value_10000_permutations": 0.0001,
+    "r_squared": 0.061105,
+    "role": "descriptive_heuristic_prescreen_tips_share_ancestry",
+    "slope_subst_per_site_per_year": 7.060816264152399e-09,
+    "x_intercept_tmrca_ce": -800.63
+  },
+  "treefile": "tree/leprae_ml.treefile"
+}

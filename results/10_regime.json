@@ -1,0 +1,225 @@
+{
+  "posterior_clade_rates": {
+    "clade_rates_subst_per_site_per_year": {
+      "ancient_uk_human": {
+        "hpd95": [
+          3.4722354860104367e-09,
+          8.164662167659252e-09
+        ],
+        "median": 5.627027238025519e-09
+      },
+      "medieval_europe_human": {
+        "hpd95": [
+          2.445604792253184e-09,
+          7.228079743209972e-09
+        ],
+        "median": 4.603175967187275e-09
+      },
+      "modern_global_human": {
+        "hpd95": [
+          4.725008869596363e-09,
+          1.0674741253389109e-08
+        ],
+        "median": 7.717774013494205e-09
+      },
+      "modern_uk_squirrel": {
+        "hpd95": [
+          4.164909037047749e-09,
+          8.646352703958483e-09
+        ],
+        "median": 6.2938921978555065e-09
+      }
+    },
+    "posterior_trees_evaluated": 16004,
+    "rate_ratio_squirrel_vs_ancient_uk_human": {
+      "hpd95": [
+        0.7371,
+        1.5889
+      ],
+      "median": 1.117,
+      "posterior_prob_squirrel_faster": 0.7256
+    },
+    "rate_ratio_squirrel_vs_modern_human": {
+      "hpd95": [
+        0.5401,
+        1.1218
+      ],
+      "median": 0.8159,
+      "posterior_prob_squirrel_faster": 0.1308
+    }
+  },
+  "posterior_clade_rates_no_crossmap_tips": {
+    "clade_rates_subst_per_site_per_year": {
+      "ancient_uk_human": {
+        "hpd95": [
+          3.61170675698192e-09,
+          9.636763581456511e-09
+        ],
+        "median": 6.524299255030344e-09
+      },
+      "medieval_europe_human": {
+        "hpd95": [
+          2.712445256705291e-09,
+          8.14192049951454e-09
+        ],
+        "median": 5.084235871772939e-09
+      },
+      "modern_global_human": {
+        "hpd95": [
+          5.096012596685509e-09,
+          1.1813754352456191e-08
+        ],
+        "median": 8.308997975380327e-09
+      },
+      "modern_uk_squirrel": {
+        "hpd95": [
+          4.401157507601687e-09,
+          9.728296033488651e-09
+        ],
+        "median": 7.014216248208801e-09
+      }
+    },
+    "posterior_trees_evaluated": 4501,
+    "rate_ratio_squirrel_vs_ancient_uk_human": {
+      "hpd95": [
+        0.6788,
+        1.5664
+      ],
+      "median": 1.0823,
+      "posterior_prob_squirrel_faster": 0.6436
+    },
+    "rate_ratio_squirrel_vs_modern_human": {
+      "hpd95": [
+        0.567,
+        1.2003
+      ],
+      "median": 0.8455,
+      "posterior_prob_squirrel_faster": 0.1913
+    }
+  },
+  "posterior_clade_rates_with_lowcov": {
+    "clade_rates_subst_per_site_per_year": {
+      "ancient_uk_human": {
+        "hpd95": [
+          3.36235357055712e-09,
+          8.104314354773023e-09
+        ],
+        "median": 5.59957765170393e-09
+      },
+      "ancient_uk_squirrel": {
+        "hpd95": [
+          6.511319461738087e-10,
+          3.097484208816089e-08
+        ],
+        "median": 8.832519459748168e-09
+      },
+      "medieval_europe_human": {
+        "hpd95": [
+          3.468439599630018e-09,
+          1.0089882568148832e-08
+        ],
+        "median": 6.441095459406152e-09
+      },
+      "modern_global_human": {
+        "hpd95": [
+          9.235637203579089e-09,
+          1.6510213765847812e-08
+        ],
+        "median": 1.2598347860118865e-08
+      },
+      "modern_uk_squirrel": {
+        "hpd95": [
+          4.713386176225213e-09,
+          9.840952489673937e-09
+        ],
+        "median": 7.154459647996144e-09
+      }
+    },
+    "posterior_trees_evaluated": 4501,
+    "rate_ratio_squirrel_vs_ancient_uk_human": {
+      "hpd95": [
+        0.7813,
+        1.8825
+      ],
+      "median": 1.2859,
+      "posterior_prob_squirrel_faster": 0.8945
+    },
+    "rate_ratio_squirrel_vs_modern_human": {
+      "hpd95": [
+        0.3872,
+        0.7938
+      ],
+      "median": 0.5672,
+      "posterior_prob_squirrel_faster": 0.0018
+    }
+  },
+  "selection_and_mutational_spectrum": {
+    "fisher_p_ct_spectrum_squirrel_vs_modern_human": 0.439272,
+    "fisher_p_nonsyn_syn_squirrel_vs_modern_human": 0.296021,
+    "hyphy_relax": {
+      "lrt_statistic": 2.000081963371485,
+      "p_value": 0.1572907014778588,
+      "relaxation_parameter_K": 1.119057341375246
+    },
+    "per_clade": {
+      "ancient_human": {
+        "C_to_T_or_G_to_A": 80,
+        "N": 38,
+        "S": 35,
+        "c_to_t_transition_fraction": 0.5128,
+        "cds_subst_per_mb": 49.0477,
+        "cds_to_pseudogene_density_ratio": 0.8059,
+        "dN_over_dS": 0.3725,
+        "dN_over_dS_ci95_clopper_pearson": [
+          0.2291,
+          0.6074
+        ],
+        "intergenic": 51,
+        "pseudo": 31,
+        "pseudogene_subst_per_mb": 60.8642,
+        "stop": 1,
+        "total_subst": 156
+      },
+      "modern_global_human": {
+        "C_to_T_or_G_to_A": 734,
+        "N": 460,
+        "S": 247,
+        "c_to_t_transition_fraction": 0.4906,
+        "cds_subst_per_mb": 473.2441,
+        "cds_to_pseudogene_density_ratio": 0.9527,
+        "dN_over_dS": 0.639,
+        "dN_over_dS_ci95_clopper_pearson": [
+          0.5463,
+          0.7489
+        ],
+        "intergenic": 529,
+        "pseudo": 253,
+        "pseudogene_subst_per_mb": 496.73,
+        "stop": 7,
+        "total_subst": 1496
+      },
+      "squirrel_clade": {
+        "C_to_T_or_G_to_A": 18,
+        "N": 14,
+        "S": 12,
+        "c_to_t_transition_fraction": 0.4286,
+        "cds_subst_per_mb": 17.233,
+        "cds_to_pseudogene_density_ratio": 1.2539,
+        "dN_over_dS": 0.4003,
+        "dN_over_dS_ci95_clopper_pearson": [
+          0.1719,
+          0.9474
+        ],
+        "intergenic": 9,
+        "pseudo": 7,
+        "pseudogene_subst_per_mb": 13.7435,
+        "stop": 0,
+        "total_subst": 42
+      }
+    },
+    "potential_nonsyn_sites": 991997.0,
+    "potential_syn_sites": 340381.0,
+    "unmasked_intact_cds_bp": 1508735,
+    "unmasked_pseudogene_bp": 509331
+  }
+}

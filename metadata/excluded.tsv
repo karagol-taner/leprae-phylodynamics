@@ -1,0 +1,346 @@
+run_accession	sample_alias	project	exclusion_reason
+SRR28001607	MMW_H101_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001606	MMW_H101_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001595	MMW_H117_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001584	MMW_H117_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001573	MMW_H117_3	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001562	MMW_H117_4	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001540	MMW_H50_2	PRJNA1021938	Urban 2024 PRJNA1021938 SAMN39973115: Skeleton 50 dental calculus un-enriched shotgun screen
+SRR28001529	MMW_H50_3	PRJNA1021938	Urban 2024 PRJNA1021938 SAMN39973116: Skeleton 50 right fifth metatarsal un-enriched shotgun screen
+SRR28001518	MMW_H60_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001605	MMW_H60_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001604	MMW_H63_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001603	MMW_H63_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001602	MMW_H64_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001601	MMW_H64_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001600	MMW_H72_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001599	MMW_H72_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001597	MMW_H80_2	PRJNA1021938	Urban 2024 PRJNA1021938 SAMN39973126: Skeleton 80 distal hand phalanx un-enriched shotgun screen
+SRR28001596	MMW_H81_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001594	MMW_H81_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001593	MMW_H87_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001592	MMW_H87_2	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001590	MMW_H94_2	PRJNA1021938	Urban 2024 PRJNA1021938 SAMN39973132: Skeleton 94 left fifth metatarsal un-enriched shotgun screen
+SRR28001528	MMW_negControl_1.1	PRJNA1021938	negative control
+SRR28001555	MMW_negControl_1.1	PRJNA1021938	negative control
+SRR28001519	MMW_negControl_1.10	PRJNA1021938	negative control
+SRR28001545	MMW_negControl_1.10	PRJNA1021938	negative control
+SRR28001527	MMW_negControl_1.2	PRJNA1021938	negative control
+SRR28001554	MMW_negControl_1.2	PRJNA1021938	negative control
+SRR28001526	MMW_negControl_1.3	PRJNA1021938	negative control
+SRR28001553	MMW_negControl_1.3	PRJNA1021938	negative control
+SRR28001525	MMW_negControl_1.4	PRJNA1021938	negative control
+SRR28001552	MMW_negControl_1.4	PRJNA1021938	negative control
+SRR28001524	MMW_negControl_1.5	PRJNA1021938	negative control
+SRR28001550	MMW_negControl_1.5	PRJNA1021938	negative control
+SRR28001523	MMW_negControl_1.6	PRJNA1021938	negative control
+SRR28001549	MMW_negControl_1.6	PRJNA1021938	negative control
+SRR28001522	MMW_negControl_1.7	PRJNA1021938	negative control
+SRR28001548	MMW_negControl_1.7	PRJNA1021938	negative control
+SRR28001521	MMW_negControl_1.8	PRJNA1021938	negative control
+SRR28001547	MMW_negControl_1.8	PRJNA1021938	negative control
+SRR28001520	MMW_negControl_1.9	PRJNA1021938	negative control
+SRR28001546	MMW_negControl_1.9	PRJNA1021938	negative control
+SRR28001544	MMW_negControl_2.1	PRJNA1021938	negative control
+SRR28001543	MMW_negControl_2.2	PRJNA1021938	negative control
+SRR28001542	MMW_negControl_2.3	PRJNA1021938	negative control
+SRR28001541	MMW_negControl_2.4	PRJNA1021938	negative control
+SRR28001539	MMW_negControl_3.1	PRJNA1021938	negative control
+SRR28001538	MMW_negControl_3.2	PRJNA1021938	negative control
+SRR28001537	MMW_negControl_3.3	PRJNA1021938	negative control
+SRR28001536	MMW_negControl_3.4	PRJNA1021938	negative control
+SRR28001535	MMW_negControl_3.5	PRJNA1021938	negative control
+SRR28001534	MMW_negControl_3.6	PRJNA1021938	negative control
+SRR28001578	SGW_S10_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001582	SGW_S11_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001583	SGW_S1_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001581	SGW_S2_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001580	SGW_S4.1_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001575	SGW_S4.2_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001586	SGW_S5_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001577	SGW_S6_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001576	SGW_S7_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001585	SGW_S8_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001579	SGW_S9_1	PRJNA1021938	un-enriched shotgun screening sample in PRJNA1021938 (<1x M. leprae coverage)
+SRR28001533	SGW_negControl_1.1	PRJNA1021938	negative control
+SRR28001559	SGW_negControl_1.1	PRJNA1021938	negative control
+SRR28001532	SGW_negControl_1.2	PRJNA1021938	negative control
+SRR28001558	SGW_negControl_1.2	PRJNA1021938	negative control
+SRR28001531	SGW_negControl_1.3	PRJNA1021938	negative control
+SRR28001557	SGW_negControl_1.3	PRJNA1021938	negative control
+SRR28001530	SGW_negControl_1.4	PRJNA1021938	negative control
+SRR28001556	SGW_negControl_1.4	PRJNA1021938	negative control
+SRR847037	10V	PRJNA200950	low-coverage Sigtuna screening library (<1M reads, un-enriched)
+SRR847040	3092V	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847041	3093F	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847044	3159Hsin	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847046	32H	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847042	3320V	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847043	3401H	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847045	FI3320	PRJNA200950	low-coverage Sigtuna screening library (un-enriched)
+SRR847055	Jorgen_1020	PRJNA200950	low-coverage Odense screening library (<0.4M reads, un-enriched)
+SRR847054	Michael_99	PRJNA200950	low-coverage screening library (<0.2M reads, un-enriched)
+SRR847048	Refshale_2	PRJNA200950	low-coverage Refshale screening library (<0.5M reads, un-enriched)
+SRR847053	Refshale_26	PRJNA200950	low-coverage Refshale screening library (<0.2M reads, un-enriched)
+SRR847049	Refshale_32	PRJNA200950	low-coverage Refshale screening library (<0.3M reads, un-enriched)
+SRR847047	Refshale_36	PRJNA200950	low-coverage Refshale screening library (<0.4M reads, un-enriched)
+SRR847083	S10	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847063	S10V3	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847084	S11	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847059	S12	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847085	S12	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847086	S13	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847087	S14	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847060	S15	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847088	S15	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847077	S2	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847078	S3	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847079	S5	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847080	S6	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847061	S7	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847081	S7	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847062	S9	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847082	S9	PRJNA200950	modern strain superseded by PRJNA317287 clinical cohort (includes S15 hypermutator)
+SRR847035	SK12	PRJNA200950	non-leprous control skeleton (Mendum 2014)
+SRR847065	SK18	PRJNA200950	low-coverage SNP-genotyping screen only, no whole genome
+SRR847066	SK19	PRJNA200950	low-coverage SNP-genotyping screen only, no whole genome
+SRR847067	SK23	PRJNA200950	low-coverage SNP-genotyping screen only, no whole genome
+SRR847068	SK7	PRJNA200950	low-coverage SNP-genotyping screen only, no whole genome
+SRR847703	water_blank	PRJNA200950	negative control
+SRR847704	water_blank	PRJNA200950	negative control
+SRR847705	water_blank	PRJNA200950	negative control
+SRR847706	water_blank	PRJNA200950	negative control
+SRR847707	water_blank	PRJNA200950	negative control
+SRR847715	water_blank	PRJNA200950	negative control
+SRR6241802	2936	PRJNA317287	excluded laboratory-passaged isolate (armadillo; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='Armadillo tissue'))
+SRR6241798	2DDS	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241803	85054	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241804	97016	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241800	Amami	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241729	Br14-1	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241728	Br14-2	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241727	Br14-3	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241734	Br14-4	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241733	Br14-5	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241736	Br2016-15	PRJNA317287	excluded nth excision-repair hypermutator (N142fs; Benjak 2018)
+SRR6241780	Indonesia-1	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241781	Izumi	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241778	Kanazawa	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241779	Kitasato	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241784	Korea-3-2	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241785	Kusatsu-6	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241782	Kyoto-1	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241799	LRC-1A	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241773	Oku-4	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241771	Ryukyu-2	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241770	Thai-237	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241769	Thai-311	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241768	Tsukuba-1	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241755	Zensho-2	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241756	Zensho-4	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241757	Zensho-5	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6241758	Zensho-9	PRJNA317287	excluded laboratory-passaged isolate (mouse_footpad; Benjak 2018 Nat Commun 9:352 Data S1 (Source of DNA='MFP'))
+SRR6263249	Body 188	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR6263255	Body 188	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR6263250	SK11	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR6263256	SK11	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR6263251	T18	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR6263257	T18	PRJNA417381	continental early medieval sample outside UK historical expansion scope
+SRR15512724	BEL024_ML4_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512606	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512608	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512667	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512678	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512711	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512722	Beja3_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512605	Beja3_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512607	Beja3_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512626	Beja3_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512645	Beja3_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512656	Beja3_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512700	Beja3_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512560	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512571	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512601	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512603	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512604	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512615	Beja4_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512600	Beja4_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512602	Beja4_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512541	Beja4_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512548	Beja4_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512582	Beja4_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512593	Beja4_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512535	Beja8_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512536	Beja8_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512539	Beja8_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512540	Beja8_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512599	Beja8_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512598	Beja8_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512533	Beja8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512534	Beja8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512537	Beja8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512538	Beja8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512594	Bergen_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512595	Bergen_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512596	Bergen_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512597	Bergen_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512691	Blockhuizen_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512687	COR_XVIII_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512688	COR_XVIII_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512690	COR_XVIII_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512684	COR_XVIII_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512685	COR_XVIII_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512686	COR_XVIII_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512524	Dryburn-Bridge_SG	PRJNA721828	un-enriched shotgun screen (<1x coverage in Pfrengle 2021)
+SRR15512526	Dryburn-Bridge_SG	PRJNA721828	un-enriched shotgun screen (<1x coverage in Pfrengle 2021)
+SRR15512528	Dryburn-Bridge_SG	PRJNA721828	un-enriched shotgun screen (<1x coverage in Pfrengle 2021)
+SRR15512530	Dryburn-Bridge_SG	PRJNA721828	un-enriched shotgun screen (<1x coverage in Pfrengle 2021)
+SRR15512525	Dryburn-Bridge_lep	PRJNA721828	low-coverage non-UDG library (<1x whole-genome threshold in Pfrengle 2021)
+SRR15512527	Dryburn-Bridge_lep	PRJNA721828	low-coverage non-UDG library (<1x whole-genome threshold in Pfrengle 2021)
+SRR15512529	Dryburn-Bridge_lep	PRJNA721828	low-coverage non-UDG library (<1x whole-genome threshold in Pfrengle 2021)
+SRR15512531	Dryburn-Bridge_lep	PRJNA721828	low-coverage non-UDG library (<1x whole-genome threshold in Pfrengle 2021)
+SRR15512523	IPT17_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512520	KirkHill_SG	PRJNA721828	un-enriched shotgun screen superseded by UDG-captured KirkHill_lep_udg
+SRR15512692	KirkHill_SG	PRJNA721828	un-enriched shotgun screen superseded by UDG-captured KirkHill_lep_udg
+SRR15512694	KirkHill_SG	PRJNA721828	un-enriched shotgun screen superseded by UDG-captured KirkHill_lep_udg
+SRR15512522	KirkHill_lep	PRJNA721828	non-UDG capture library superseded by high-coverage UDG KirkHill_lep_udg
+SRR15512693	KirkHill_lep	PRJNA721828	non-UDG capture library superseded by high-coverage UDG KirkHill_lep_udg
+SRR15512695	KirkHill_lep	PRJNA721828	non-UDG capture library superseded by high-coverage UDG KirkHill_lep_udg
+SRR15512572	PAVd09_I.34_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512574	PAVd09_I.34_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512570	PAVd09_I.34_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512573	PAVd09_I.34_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512575	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512576	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512578	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512579	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512580	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512583	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512585	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512586	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512587	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512588	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512589	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512590	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512591	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512592	PAVd09_I.5_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512577	PAVd09_I.5_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512581	PAVd09_I.5_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512584	PAVd09_I.5_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512683	Russia_7546-671_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512542	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512559	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512561	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512563	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512565	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512566	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512567	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512568	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512569	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512682	Russia_7546-671_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512562	Russia_7546-671_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512564	Russia_7546-671_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512681	Russia_7546-695_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512545	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512546	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512556	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512557	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512558	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512680	Russia_7546-695_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512679	Russia_Kich-Malka_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512543	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512544	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512553	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512554	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512555	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512677	Russia_Kich-Malka_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512675	SantaLucia-Segovia_348B_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512676	SantaLucia-Segovia_348B_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512550	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512552	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512666	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512669	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512671	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512674	Santarem_2385_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512547	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512551	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512665	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512668	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512670	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512672	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512673	Santarem_2385_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512641	UF100_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512636	UF101_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512637	UF101_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512638	UF101_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512639	UF101_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512640	UF101_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512635	UF102	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512721	UF102	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512719	UF103_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512720	UF103_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512718	UF104_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512654	UF11_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512659	UF11_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512655	UF11_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512657	UF11_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512658	UF11_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512653	UF18_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512651	UF21_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512652	UF21_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512648	UF21_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512649	UF21_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512650	UF21_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512642	UF25_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512647	UF25_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512643	UF25_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512644	UF25_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512646	UF25_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512713	UF700	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512714	UF700	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512715	UF700_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512716	UF700_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512717	UF700_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512708	UF701_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512709	UF701_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512710	UF701_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512712	UF701_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512706	UF702_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512707	UF702_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512701	UF703_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512705	UF703_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512702	UF703_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512703	UF703_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512704	UF703_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512627	UF800	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512628	UF800	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512629	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512630	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512631	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512632	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512633	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512634	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512698	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512699	UF800_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512622	UF801_SG	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512620	UF801_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512621	UF801_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512623	UF801_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512624	UF801_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512625	UF801_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512618	UF802_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512619	UF802_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512612	UF803_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512617	UF803_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512609	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512610	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512611	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512613	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512614	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512616	UF803_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512660	UF8_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512664	UF8_lep	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512661	UF8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512662	UF8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline
+SRR15512663	UF8_lep_udg	PRJNA721828	non-UK continental sample in PRJNA721828 outside UK historical baseline

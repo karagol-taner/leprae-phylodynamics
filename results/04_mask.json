@@ -1,0 +1,19 @@
+{
+  "bed": "mask/excluded.bed",
+  "callable_fraction": 0.900719,
+  "callable_positions": 2943734,
+  "conserved_housekeeping_net_added_bp": 179582,
+  "excluded_fraction": 0.099281,
+  "excluded_intervals": 577,
+  "excluded_positions": 324469,
+  "genbank_conserved_housekeeping_bp": 179848,
+  "genbank_conserved_housekeeping_loci": 166,
+  "genbank_repeat_pe_ppe_bp": 22132,
+  "genbank_rrna_trna_bp": 9082,
+  "housekeeping_bed": "mask/conserved_housekeeping.bed",
+  "kmer": 35,
+  "low_complexity_bp": 348,
+  "mask_version": 2,
+  "max_mismatch": 2,
+  "nonunique_35mer_bp": 117413
+}
