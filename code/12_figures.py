@@ -924,15 +924,16 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
     max_xb_3i = max(xs_b[t] for t in b3i_clade.get_terminals())
     ax_b.add_patch(mpatches.Rectangle(
         (xs_b[b3i_clade] - 1.8e-6, min(b3i_ys) - 0.52),
-        (max_xb_3i - xs_b[b3i_clade]) + 1.8e-5,
+        (max_xb_3i - xs_b[b3i_clade]) + 2.35e-5,
         (max(b3i_ys) - min(b3i_ys)) + 1.04,
         facecolor="#F8FAFC", edgecolor="#0F766E", lw=0.85, ls="--", zorder=1
     ))
     b3i_sup = parse_support(b3i_clade.name)
     b3i_sup_str = f"{b3i_sup[0]:.0f}/{int(round(b3i_sup[1]))}" if b3i_sup else "Branch 3I"
-    ax_b.text(xs_b[b3i_clade] + 2.1e-5, max(b3i_ys) - 0.8, f"Branch 3I (n = {len(b3i_set)}; {b3i_sup_str};\nenlarged in c)",
-              fontsize=6.3, fontweight="bold", color="#0F766E", va="top", ha="left",
-              bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#0F766E", lw=0.5, alpha=0.92), zorder=6)
+    ax_b.text(xs_b[b3i_clade] - 1.8e-6, max(b3i_ys) + 0.95,
+              f"Branch 3I (n = {len(b3i_set)}; {b3i_sup_str}; enlarged in c)",
+              fontsize=6.2, fontweight="bold", color="#0F766E", va="bottom", ha="left",
+              bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#0F766E", lw=0.5, alpha=0.94), zorder=6)
     for t in tips_b:
         coh = meta.get(t.name, {}).get("cohort", "modern_global_human")
         col = PAL.get(coh, "#475569")
@@ -943,8 +944,8 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
                   fontweight="bold" if is_key else "normal", color=col if is_key else "#64748B", va="center", zorder=5)
     ax_b.plot([0.5e-5, 2.5e-5], [-3.0, -3.0], color="#0F172A", lw=1.5)
     ax_b.text(1.5e-5, -5.2, "2.0 x 10^-5 subst/callable site", fontsize=6.7, ha="center", color="#0F172A")
-    ax_b.set_xlim(-0.3e-5, max_xb + 3.0e-5)
-    ax_b.set_ylim(-7.5, len(tips_b) + 3.0)
+    ax_b.set_xlim(-0.3e-5, max_xb + 3.2e-5)
+    ax_b.set_ylim(-7.5, len(tips_b) + 4.5)
     ax_b.axis("off")
 
     xs_c, ys_c, tips_c = compute_phylo_coords(b3i_clade, 0.0)
@@ -973,7 +974,8 @@ def build_figure2_ml_and_barcode(meta, rec, fig_receipt):
         n_desc = len(nd.get_terminals())
         if sup and n_desc in (32, 30, 16, 14, 9):
             sa, ub = sup
-            txt = f"UFBoot {int(round(ub))}" if sa < 50 else f"{sa:.0f}/{int(round(ub))}"
+            sa_s = f"{int(round(sa))}" if abs(sa - round(sa)) < 0.05 else f"{sa:.1f}"
+            txt = f"UFBoot {int(round(ub))}" if sa < 50 else f"{sa_s}/{int(round(ub))}"
             if n_desc == 32:
                 dx, dy, ha = -0.7e-6, 1.15, "right"
             elif n_desc == 14 and ys_c[nd] > 20.0:
@@ -1209,9 +1211,9 @@ def build_figure3_chronogram(meta, rec):
     xr_a = 2020.0 + 0.095 * span_a
 
     ax_a.add_patch(mpatches.Rectangle(
-        (b3i_mcc["date_ce"] - 0.02 * span_a, min(b3i_ys) - 0.48),
-        (xr_a - 0.01 * span_a) - (b3i_mcc["date_ce"] - 0.02 * span_a),
-        (max(b3i_ys) - min(b3i_ys)) + 0.96,
+        (b3i_mcc["date_ce"] - 0.02 * span_a, min(b3i_ys) - 0.54),
+        2034.0 - (b3i_mcc["date_ce"] - 0.02 * span_a),
+        (max(b3i_ys) - min(b3i_ys)) + 1.06,
         facecolor="#F8FAFC", edgecolor="#0F766E", lw=0.85, ls="--", zorder=1
     ))
     ax_a.text(b3i_mcc["date_ce"] - 0.012 * span_a, max(b3i_ys) - 1.5, "Branch 3I\n(enlarged in b)",
@@ -1251,7 +1253,7 @@ def build_figure3_chronogram(meta, rec):
                   color=PAL["modern_uk_squirrel"], lw=2.8, alpha=0.45, solid_capstyle="round", zorder=3)
     tmrca_log = c09["models"][pref_clk]["clade_mrca_date_ce"]["set_modern_uk_squirrel"]
     ax_b.annotate(
-        f"Brownsea founder crown (PP = {tmrca_log.get('posterior_prob_monophyletic', 1.0):.2f})\nPosterior tMRCA: {tmrca_log['median']:.1f} CE\n(95% HPD: {tmrca_log['hpd95'][0]:.0f}-{tmrca_log['hpd95'][1]:.0f} CE)",
+        f"Brownsea founder crown (PP = {tmrca_log.get('posterior_prob_monophyletic', 1.0):.2f})\nPosterior tMRCA: {tmrca_log['median']:.0f} CE\n(95% HPD: {tmrca_log['hpd95'][0]:.0f}-{tmrca_log['hpd95'][1]:.0f} CE)",
         xy=(sq_mcc["date_ce"], sq_mcc["y"]),
         xytext=(sq_mcc["date_ce"] - 110, sq_mcc["y"] + 2.5),
         ha="right",
@@ -1306,9 +1308,9 @@ def build_figure3_chronogram(meta, rec):
     if nx_key in c09["models"]:
         cand_models.append((nx_key, "Excl. GC96 & JDS097\n(114-taxon sensitivity)", f"leprae_{nx_key}.log", "#475569"))
     if "ucld_skyline" in c09["models"]:
-        cand_models.append(("ucld_skyline", "UCLD + Skyline\n(5-group coalescent)", "leprae_ucld_skyline.log", "#854D0E"))
+        cand_models.append(("ucld_skyline", "UCLD + Skyline\n(exploratory; ESS < 200)", "leprae_ucld_skyline.log", "#854D0E"))
     if "with_lowcov_ucld" in c09["models"]:
-        cand_models.append(("with_lowcov_ucld", "With SGW_S3_1 (2x)\n(117-taxon sensitivity)", "leprae_with_lowcov_ucld.log", "#6B21A8"))
+        cand_models.append(("with_lowcov_ucld", "With SGW_S3_1 (2x)\n(exploratory 117-taxon)", "leprae_with_lowcov_ucld.log", "#6B21A8"))
 
     xg = np.linspace(1450, 2016, 400)
     for idx, (mkey, mlbl, lfn, col) in enumerate(reversed(cand_models)):
@@ -1326,11 +1328,11 @@ def build_figure3_chronogram(meta, rec):
             ax_c.plot(xg, idx + dens, color=col, lw=1.1)
         ax_c.plot([lo, hi], [idx, idx], color=col, lw=2.4, solid_capstyle="round", zorder=4)
         ax_c.plot(med, idx, marker="D", ms=5.5, color=col, mec="white", mew=0.6, zorder=5)
-        ax_c.text(1460, idx + 0.14, f"{med:.1f} CE ({lo:.0f}-{hi:.0f})",
-                  fontsize=6.5, fontweight="bold", color=col, va="center", ha="left")
+        ax_c.text(1298, idx + 0.12, f"{med:.0f} CE ({lo:.0f}-{hi:.0f})",
+                  fontsize=6.4, fontweight="bold", color=col, va="center", ha="left")
     ax_c.set_yticks(range(len(cand_models)))
     ax_c.set_yticklabels([x[1] for x in reversed(cand_models)], fontsize=6.6)
-    ax_c.set_xlim(1450, 2025)
+    ax_c.set_xlim(1285, 2025)
     ax_c.set_ylim(-0.35, len(cand_models) - 0.35)
     ax_c.set_xticks([1500, 1600, 1700, 1800, 1900, 2000])
     ax_c.set_xticklabels(["1500 CE", "1600 CE", "1700 CE", "1800 CE", "1900 CE", "2000 CE"], fontsize=7.2)
@@ -2085,7 +2087,7 @@ def build_supp_figures(meta, rec):
     nx_k = f"no_crossmap_{pref_clk}"
     if nx_k in c09["models"]:
         s1c_items.append((nx_k, "Excl. GC96/JDS097\n(114 taxa, 3x)", "#0F766E", "^"))
-    s1c_items.append(("with_lowcov_ucld", "With SGW_S3_1\n(117 taxa, 2x)", PAL["outgroup_lepromatosis"], "s"))
+    s1c_items.append(("with_lowcov_ucld", "With SGW_S3_1\n(exploratory 2x)", PAL["outgroup_lepromatosis"], "s"))
 
     ymax_s1c = 0.0
     for idx_m, (mk, ml, mc, mf) in enumerate(s1c_items):
@@ -2097,7 +2099,7 @@ def build_supp_figures(meta, rec):
         bw_m = md_m["clade_mrca_date_ce"]["set_modern_uk_squirrel"]["median"]
         ax3.errorbar([idx_m], [med_kyr], yerr=[[med_kyr - lo_kyr], [hi_kyr - med_kyr]],
                      fmt=mf, ms=6.5, color=mc, lw=2.0, capsize=4)
-        ax3.text(idx_m, hi_kyr + 0.8, f"{med_kyr:.2f} kyr\n(Brownsea:\n{bw_m:.1f} CE)",
+        ax3.text(idx_m, hi_kyr + 0.8, f"{med_kyr:.2f} kyr\n(Brownsea:\n{bw_m:.0f} CE)",
                  ha="center", va="bottom", fontsize=6.2, fontweight="bold", color=mc)
     ax3.set_xticks(range(len(s1c_items)))
     ax3.set_xticklabels([x[1] for x in s1c_items], fontsize=6.8)
@@ -2121,7 +2123,7 @@ def build_supp_figures(meta, rec):
     for ax_cur, fn_mcc, x_caption in [
         (axs2_a, f"leprae_{alt_clk}_mcc.tree", alt_cap),
         (axs2_b, "leprae_ucld_skyline_mcc.tree",
-         "Calendar year (UCLD + Coalescent Bayesian Skyline MCC; n = 116 taxa)"),
+         "Calendar year (Exploratory UCLD + Coalescent Bayesian Skyline MCC; n = 116 taxa)"),
     ]:
         rt, gt = parse_mcc_nexus(os.path.join(V2, "beast", fn_mcc), max_tip_ce=2016.0)
 
@@ -2207,8 +2209,10 @@ def build_supp_figures(meta, rec):
     ess_models = [("strict", "Strict clock", PAL["ancient_uk_human"]), ("ucld", "UCLD clock", PAL["modern_uk_squirrel"])]
     if f"no_crossmap_{pref_clk}" in c09["models"]:
         ess_models.append((f"no_crossmap_{pref_clk}", "114-taxon sensitivity", "#475569"))
+    if "ucld_skyline" in c09["models"]:
+        ess_models.append(("ucld_skyline", "UCLD + Skyline (exploratory)", "#854D0E"))
     if "with_lowcov_ucld" in c09["models"]:
-        ess_models.append(("with_lowcov_ucld", "117-taxon +SGW_S3_1", PAL["outgroup_lepromatosis"]))
+        ess_models.append(("with_lowcov_ucld", "117-taxon +SGW_S3_1 (exploratory)", PAL["outgroup_lepromatosis"]))
     h_bar = 0.72 / len(ess_models)
     offs = np.linspace(0.36 - 0.5 * h_bar, -0.36 + 0.5 * h_bar, len(ess_models))
     min_ess_seen = 200.0
@@ -2222,12 +2226,12 @@ def build_supp_figures(meta, rec):
     ax3_d.axvline(200.0, color="#0F172A", lw=1.0, ls="--")
     ax3_d.text(215.0, 5.52, "Min per-chain ESS = 200", fontsize=6.4, fontweight="bold", color="#0F172A", va="center")
     ax3_d.set_xscale("log")
-    ax3_d.set_xlim(min(50.0, max(3.0, min_ess_seen * 0.7)), 16000)
-    ax3_d.set_ylim(-0.55, 5.85)
+    ax3_d.set_xlim(min(30.0, max(3.0, min_ess_seen * 0.7)), 16000)
+    ax3_d.set_ylim(-1.60, 5.85)
     ax3_d.set_yticks(yp)
     ax3_d.set_yticklabels([x[1] for x in ess_params], fontsize=7.2, fontweight="bold")
     ax3_d.set_xlabel("Minimum per-chain effective sample size (ESS; log scale)", fontsize=7.5)
-    ax3_d.legend(loc="lower right", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=6.2)
+    ax3_d.legend(loc="lower right", ncol=2, frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=5.8)
     despine(ax3_d)
 
     panel_tag_xy(fig3, 0.018, 0.968, "a")
